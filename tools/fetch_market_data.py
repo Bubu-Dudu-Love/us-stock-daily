@@ -5,8 +5,8 @@ import json, os, subprocess, urllib.parse
 from datetime import datetime, timezone, timedelta
 
 TICKERS = [("GSPC", "^GSPC"), ("IXIC", "^IXIC"), ("DJI", "^DJI"), ("SMH", "SMH")]
-EXPECT  = {"GSPC": 6893.32, "IXIC": 23108.89, "DJI": 47719.03, "SMH": 409.65}
-CUTOFF  = "2026-12-15"
+EXPECT  = {"GSPC": 6969.82, "IXIC": 23429.28, "DJI": 47903.02, "SMH": 432.44}
+CUTOFF  = "2026-12-16"
 UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36"
 
 out = {}
