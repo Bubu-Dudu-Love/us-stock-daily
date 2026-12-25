@@ -1,0 +1,1152 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>美股日报 · 2026-12-24 · 芯片禁令确认落地而大盘靠关税休战翻红</title>
+<meta name="description" content="美股日报 2026-12-24（平安夜半日市）：特朗普确认将签署《出口管制现代化法案》禁售含 NVDA Blackwell 的最先进 AI 芯片赴华，但财长 Bessent 宣布中美关税休战延至 2027-07-10 对冲，三大指数小涨——道指 +0.86%、标普 +0.71%、纳指 +0.63%，半导体 SMH −0.67% 全场唯一收绿。防御/价值领先、科技垫后。IREN +8.62%、SMR +5.94% 薄市弹升触发。天然气 −11.80% 暖冬暴跌。10Y 5.028%、VIX 14.82、恐惧贪婪 54.3。">
+<meta property="og:title" content="美股日报 · 2026-12-24">
+<meta property="og:description" content="平安夜半日市：特朗普确认签署对华 AI 芯片出口禁令，被中美关税休战延至 2027-07-10 对冲，指数小涨——道指 +0.86%、标普 +0.71%、纳指 +0.63%，半导体 SMH −0.67% 独自收绿、死叉破位。防御/价值领先科技垫后，广度健康 RSP 微胜 SPY。IREN +8.62%、SMR +5.94% 薄市弹升。天然气 −11.80%。10Y 5.028%、VIX 14.82。">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="site.css?v=2026-12-24">
+</head>
+<body>
+<button id="calBtn" class="cal-btn" hidden>📅 <span id="calCur"></span></button>
+<div id="calPanel" class="cal-panel" hidden>
+  <div class="cal-head"><button id="calPrev" aria-label="上月">‹</button><span id="calTitle"></span><button id="calNext" aria-label="下月">›</button></div>
+  <div class="cal-week"><span>日</span><span>一</span><span>二</span><span>三</span><span>四</span><span>五</span><span>六</span></div>
+  <div class="cal-grid" id="calGrid"></div>
+  <div class="cal-foot" id="calFoot"></div>
+</div>
+
+<!-- ============ 封面 ============ -->
+<header class="hero">
+  <canvas id="heroFx" aria-hidden="true"></canvas>
+  <div class="hero-inner" style="--accent:var(--green)">
+    <div class="hero-kicker">US STOCK MARKET · DAILY BRIEF</div>
+    <div class="hero-title-row">
+      <div class="hero-bar"></div>
+      <div>
+        <h1 class="hero-title">美股日报</h1>
+        <div class="hero-date num">2026 年 12 月 24 日 · 周四 · 平安夜半日市</div>
+      </div>
+    </div>
+    <div class="hero-theme">
+      <div class="hero-theme-label">TODAY'S THEME · 今日定调</div>
+      <div class="hero-theme-text">特朗普确认将签署对华最先进 AI 芯片出口禁令，利空靴子落地<br>中美关税休战延长六个月对冲风险偏好，三大指数小幅翻红<br>防御与价值板块领先、科技垫后，半导体直面禁令独自收绿<br>低波动高度依赖极薄假期流动性，并非风险真正解除</div>
+    </div>
+    <div class="hero-meta">
+      <span>数据截至美东时间 2026 年 12 月 24 日收盘（平安夜 13:00 提前收盘）</span>
+    </div>
+  </div>
+</header>
+<div class="tape" id="tape" hidden><div class="tape-track" id="tapeTrack"></div></div>
+
+<!-- ============ 摘要 + 今日研判（上下结构：摘要两列在上，研判同宽在下）============ -->
+<div class="top-split">
+<section class="summary">
+  <div class="sec-head"><span class="sec-no">SUMMARY</span><h2 class="sec-title">今日摘要</h2></div>
+  <div class="sec-sub">TL;DR · 当日最重要的事</div>
+  <div class="summary-grid">
+    <div class="sum-card" style="--accent:var(--green)">
+      <h3>⭐ 芯片禁令靴子落地，大盘却靠关税休战翻红</h3>
+      <p>昨日悬念今日落地：特朗普确认将签署《出口管制现代化法案》，禁售含 NVDA Blackwell 在内的最先进 AI 芯片赴华。但利空并未发酵成踩踏——财长 Bessent 同日宣布中美关税休战延至 2027-07-10 对冲风险偏好，加之特朗普保留"执行细节由总统定"的弹性。三大指数小幅翻红：道指 <strong class="num up">+0.86%</strong>、标普 <strong class="num up">+0.71%</strong>、纳指 <strong class="num up">+0.63%</strong>。</p>
+    </div>
+    <div class="sum-card" style="--accent:var(--red)">
+      <h3>半导体独自消化禁令，防御/价值领先</h3>
+      <p>板块呈典型避险内部结构：11 大板块全数收涨，但被禁令直接波及的科技 <strong class="num up">XLK +0.45%</strong> 全场最弱、半导体 <strong class="num down">SMH −0.67%</strong> 是唯一收绿的大类——且其技术面已死叉破位、远低于 MA50/MA200。防御与价值承接买盘：地产 <strong class="num up">XLRE +1.19%</strong>、通信 <strong class="num up">XLC +1.21%</strong>、金融 <strong class="num up">XLF +1.04%</strong> 领涨，是"托指数的另一条腿"。</p>
+    </div>
+    <div class="sum-card" style="--accent:var(--green)">
+      <h3>薄市低波动，广度健康但须打折</h3>
+      <p>平安夜半日交易、成交极度清淡，VIX 塌至 <strong class="num down">14.82</strong>（−5.48%）、恐惧贪婪 54.3 中性。低波动很大程度是机构休假+机械买盘+薄市挤压的结果，而非风险出清——高盛已将年末 Santa rally 定性为"轧空而非基本面"，四大支撑柱 1 月初同步退场。但上涨广度真实健康：等权 <strong class="num up">RSP +0.83%</strong> 微胜市值加权 <strong class="num up">SPY +0.79%</strong>，并非少数权重股独撑。</p>
+    </div>
+    <div class="sum-card" style="--accent:var(--red)">
+      <h3>鹰派利率压顶，天然气暖冬暴跌</h3>
+      <p>宏观底色是加息周期：12-9 FOMC 已加息至 4.00–4.25%、FedWatch 定价 1-27 再加息 85%，<strong class="num up">10Y 美债 5.028%</strong>、30Y 5.432% 高企，叠加核心 PCE 同比 <strong class="num up">3.4%</strong> 通胀黏，对长久期 AI 成长股估值持续折现施压。大宗端天然气因暖冬预报+库存过剩单日暴跌 <strong class="num down">−11.80%</strong>，与股市主线弱相关；黄金 <strong class="num up">+0.78%</strong> 站稳 3,600 上方。</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 今日研判 ============ -->
+<section class="stance">
+  <div class="sec-head"><span class="sec-no">STANCE</span><h2 class="sec-title">今日研判</h2></div>
+  <div class="sec-sub stance-sub"><span>⚠️ 分析观点 · 非投资建议</span></div>
+  <!-- 框1：主线归因 -->
+  <div class="stance-card" style="margin-bottom:12px;">
+    <div class="stance-body">
+      <h3>主线归因</h3>
+      <div class="stance-tone">对华最先进 AI 芯片出口禁令确认落地，被关税休战延长与极薄假期流动性对冲成拉锯，表层小涨、半导体独弱，鹰派货币政策持续压顶估值——这是多主线含对冲的拉锯日，净方向偏多但克制。</div>
+      <ul class="stance-attr cols2">
+        <li><b>A｜出口管制落地·偏空（政策/出口管制）：</b>特朗普确认将签署《出口管制现代化法案》（国会 331-0 全票通过），禁售含 NVDA Blackwell 的最先进 AI 芯片赴华；但自曝该法"可能大幅拉低芯片股、引发贸易战"，并保留"执行细节由总统定"弹性（对华放行口径仍为 H200）——这条执行弹性是利空未发酵成踩踏的关键缓冲</li>
+        <li><b>B｜关税休战·对冲偏多（政策/贸易）：</b>财长 Bessent 宣布中美关税休战延至 2027-07-10，直接支撑风险偏好，是今日指数翻红的主要承托</li>
+        <li><b>C｜鹰派货币·偏空（货币政策）：</b>12-9 FOMC 已加息至 4.00–4.25%、1-27 再加息概率 85%，<strong class="num up">10Y 5.028%</strong>、30Y 5.432% 高企压制长久期成长股估值</li>
+        <li><b>D｜结构·极薄假期流动性：</b>平安夜半日、被动 ETF 占比高、单笔冲击放大；高盛指年末 Santa rally 偏轧空/机械买盘，VIX 塌至 <strong class="num down">14.82</strong>（−5.48%）更像薄市挤压、非风险解除</li>
+        <li><b>结构软肋（最弱一环·技术破位）：</b>半导体 <strong class="num down">SMH −0.67%</strong> 收 448.65、全场唯一收绿，远低于 MA50(477)/MA200(529)、死叉格局，是禁令最直接受限环节、也是本轮最弱技术面</li>
+      </ul>
+    </div>
+  </div>
+  <!-- 框2：情景反应 -->
+  <div class="stance-card" style="margin-bottom:12px;">
+    <div class="stance-body">
+      <h3>情景反应</h3>
+      <div class="crt-legend"><i style="background:var(--green)"></i>涨<i style="background:var(--bg);border:1px solid var(--line)"></i>横<i style="background:var(--red)"></i>跌 · 概率为「给定情景下」的反应倾向，非情景发生概率</div>
+      <div class="stance-grid3" style="grid-template-columns:repeat(2,1fr)">
+      <div class="stance-tbl">
+      <div class="crt-title">大盘反应表 <span class="tk">^IXIC · 横盘界 ±1% · 窗口 3 日或到下一重大催化</span></div>
+      <div class="crt-item">
+        <div class="crt-trigger"><b>A 签署后执行细则维持弹性且 SMH 不破 12-24 低点</b></div>
+        <div class="crt-bar"><div class="crt-seg up modal" style="width:50%"><b>50%</b></div><div class="crt-seg flat" style="width:32%">32%</div><div class="crt-seg down" style="width:18%">18%</div></div>
+      </div>
+      <div class="crt-item">
+        <div class="crt-trigger"><b>B 北京证实扩大稀土反制，或禁售范围明确收紧</b></div>
+        <div class="crt-bar"><div class="crt-seg up" style="width:15%">15%</div><div class="crt-seg flat" style="width:28%">28%</div><div class="crt-seg down modal" style="width:57%"><b>57%</b></div></div>
+      </div>
+      <div class="crt-item">
+        <div class="crt-trigger"><b>C 细则未定进 1 月首周、机械买盘退场而无新催化</b></div>
+        <div class="crt-bar"><div class="crt-seg up" style="width:28%">28%</div><div class="crt-seg flat modal" style="width:40%"><b>40%</b></div><div class="crt-seg down" style="width:32%">32%</div></div>
+      </div>
+      <div class="crt-note" style="font-size:12px;color:var(--subink);margin:2px 0 10px;">执行弹性被解读为雷声大雨点小+休战红利+薄市轧空，指数惯性上行（A）；反制升级反噬利好腿、节后真实流动性放大对华敞口重定价转空（B）；政策悬置+支撑柱退场则低波动假象失托、缺方向震荡（C）。</div>
+      </div>
+      <div class="stance-tbl">
+      <div class="crt-title">板块反应表 · 半导体 <span class="tk">SMH · 横盘界 ±2% · 窗口 3 日</span></div>
+      <div class="crt-item">
+        <div class="crt-trigger"><b>A 执行维持弹性+抛压衰竭，放量收复 MA50(477) 上方</b></div>
+        <div class="crt-bar"><div class="crt-seg up modal" style="width:52%"><b>52%</b></div><div class="crt-seg flat" style="width:26%">26%</div><div class="crt-seg down" style="width:22%">22%</div></div>
+      </div>
+      <div class="crt-item">
+        <div class="crt-trigger"><b>B 禁售细则趋严或稀土反制坐实，跌破 12-24 低点续探</b></div>
+        <div class="crt-bar"><div class="crt-seg up" style="width:13%">13%</div><div class="crt-seg flat" style="width:22%">22%</div><div class="crt-seg down modal" style="width:65%"><b>65%</b></div></div>
+      </div>
+      <div class="crt-note" style="font-size:12px;color:var(--subink);margin:2px 0 10px;">半导体是禁令直接标的且技术面全场最弱（死叉、远低于两条均线），对"执行弹性 vs 细则趋严"的敏感度显著高于大盘——A 靠超卖反抽+抛压衰竭修复，B 则是对华营收敞口被重新定价的基本面杀，52 周低 359.86 为极端下行目标。</div>
+      </div>
+      </div>
+    </div>
+  </div>
+  <!-- 框3：关键观察点 -->
+  <div class="stance-card">
+    <div class="stance-body">
+      <h3>关键观察点</h3>
+      <ul class="obs-grid">
+        <li>⭐ <b>法案签署后的执行细则/实施时间表</b>——维持"总统弹性、H200 可售"口径（偏 A），还是明确收紧禁售范围（偏 B），是整张表的总开关</li>
+        <li><b>北京对稀土反制是否由官方证实</b>——目前仅 Reuters 匿名源、北京未证实（传闻）；一旦坐实即贸易战升级信号（偏 B）</li>
+        <li><b>SMH 能否放量收复 MA50(477)</b>——这是半导体从"技术破位"转"企稳反抽"的分水岭，是板块表 A 的必要条件</li>
+        <li><b>1 月首周真实流动性回归 + CTA/期权机械买盘退场</b>——薄市低波动（VIX 14.82）能否延续，还是支撑柱抽离后波动回补（偏 C/B）</li>
+        <li><b>1-27 FOMC 前的利率路径</b>——10Y 5.028%、再加息概率 85% 的鹰派压顶若进一步强化，会抬高整张表的下行权重</li>
+        <li>⚠️ <b>风险</b>——今日低波动与翻红高度依赖极薄假期流动性和机械买盘；若 1 月初真实成交回归时，禁令冲击、鹰派利率、潜在稀土反制三者同时重定价，当前"休战主导"的权重结构可能迅速翻转，大盘表 A 档概率将显著失效</li>
+      </ul>
+    </div>
+    <div class="stance-disc">本栏为基于公开信息的分析与教育性研究，不构成个性化投资建议；市场有风险，决策需自负。概率为研判的主观判断，用于表达条件下的反应倾向，不预测哪个情景会发生。</div>
+  </div>
+</section>
+</div>
+
+<!-- ============ 主体 ============ -->
+<div class="main">
+  <nav class="nav" aria-label="板块导航">
+    <div class="nav-label">SECTIONS · 板块</div>
+    <ul class="nav-list" id="navList">
+      <li><button class="nav-btn active" data-page="radar"><span class="n">I</span>未来事件雷达</button></li>
+      <li><button class="nav-btn" data-page="market"><span class="n">II</span>大盘总览</button></li>
+      <li><button class="nav-btn" data-page="tech"><span class="n">III</span>技术面与资金面</button></li>
+      <li><button class="nav-btn" data-page="macro"><span class="n">IV</span>宏观 · 地缘</button></li>
+      <li><button class="nav-btn" data-page="earnings"><span class="n">V</span>财报预告</button></li>
+      <li><button class="nav-btn" data-page="stocks"><span class="n">VI</span>重点个股</button></li>
+      <li><button class="nav-btn" data-page="people"><span class="n">VII</span>关键人物</button></li>
+    </ul>
+    <div class="nav-foot">点击标题切换板块</div>
+  </nav>
+
+  <main class="panel" id="panel">
+
+    <!-- ===== 未来事件雷达 ===== -->
+    <section class="page active" id="page-radar">
+      <div class="page-head">
+        <span class="sec-no">I / EVENT RADAR</span>
+        <h2>未来事件雷达</h2>
+        <div class="desc">未来 2 周关键事件 · 全部时间为美东时间（ET）</div>
+      </div>
+      <div class="tbl-wrap"><table>
+        <thead><tr><th>日期 (ET)</th><th>距今</th><th>事件</th><th>预期 / 前值 / 看点</th></tr></thead>
+        <tbody>
+          <tr><td class="gtl-hot">12/24（周四）13:00</td><td class="nw">当日</td><td><strong>平安夜 · 美股提前收盘</strong></td><td>半日交易，年末薄流动性</td></tr>
+          <tr><td>12/25（周五）</td><td class="nw">1 天</td><td>圣诞节 · 美股休市</td><td>—</td></tr>
+          <tr><td>12/28（周一）</td><td class="nw">4 天</td><td>节后首个全天交易日</td><td>四大市场恢复正常（12/26–27 周末）</td></tr>
+          <tr><td>12/31（周四）</td><td class="nw">7 天</td><td>2026 年最后交易日</td><td>窗口美化 / 税损收割最后截止</td></tr>
+          <tr><td>2027/01/01（周五）</td><td class="nw">8 天</td><td>元旦 · 美股休市</td><td>—</td></tr>
+          <tr><td>2027/01/04（周一）</td><td class="nw">11 天</td><td>CES 2027 媒体日开始（拉斯维加斯）</td><td>NVDA/AMD/QCOM/INTC AI 芯片发布看点</td></tr>
+          <tr><td>2027/01/05（周二）10:00</td><td class="nw">12 天</td><td>ISM 制造业 PMI（12 月）</td><td>关注收缩/扩张边界</td></tr>
+          <tr><td>2027/01/06（周三）</td><td class="nw">13 天</td><td>CES 2027 正式开幕（至 1/9）</td><td>AI PC / 机器人 / 汽车芯片看点</td></tr>
+          <tr><td>2027/01/08（周五）08:30</td><td class="nw">15 天</td><td><strong>非农就业（12 月）</strong></td><td>2027 年首个重磅宏观，就业韧性</td></tr>
+          <tr><td>2027/01/13（周三）08:30</td><td class="nw">20 天</td><td>CPI（12 月）</td><td>核心 CPI 是 1 月 FOMC 关键输入</td></tr>
+          <tr><td>2027/01/14（周四）08:30</td><td class="nw">21 天</td><td>PPI（12 月）</td><td>上游通胀</td></tr>
+          <tr><td>2027/01/26–27（周二–三）</td><td class="nw">34 天</td><td><strong>FOMC 利率决议</strong></td><td>FedWatch 定价再加息 85%；1/27 14:00 ET 宣布</td></tr>
+          <tr><td>2027/01/27（周三）盘后</td><td class="nw">34 天</td><td><strong>MSFT / META 财报（预计）</strong></td><td>Azure 增速/Capex；广告与 AI 投入，官方未定档</td></tr>
+        </tbody>
+      </table></div>
+      <div class="callout callout-gold"><strong>后市焦点</strong> · 12/25 圣诞休市 · 12/31 年末末日 · 1/4 CES 2027 · 1/8 非农 · 1/13 CPI · 1/26–27 FOMC</div>
+      <p class="src">来源：<a href="https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm" target="_blank" rel="noopener">FOMC 日历 - Fed</a> · <a href="https://www.bls.gov/" target="_blank" rel="noopener">BLS · 就业数据</a></p>
+    </section>
+
+    <!-- ===== 大盘总览 ===== -->
+    <section class="page" id="page-market">
+      <div class="page-head">
+        <span class="sec-no">II / MARKET OVERVIEW</span>
+        <h2>大盘总览</h2>
+        <div class="desc">道指 50,539 +0.86% · 标普 7,431 +0.71% · 纳指 25,187 +0.63% · 罗素 2,701 +0.47% · SMH 448.65 −0.67% · 黄金 $3,647 +0.78% · BTC −2.05% · VIX 14.82 −5.48% · 广度 RSP−SPY +0.04pp</div>
+      </div>
+
+      <div class="spark-grid" id="sparkGrid" hidden></div>
+
+      <div class="callout callout-gold"><strong>⭐ 核心读法：</strong>平安夜半日市，最大的一只靴子落地——特朗普确认将签署《出口管制现代化法案》，禁售含 NVDA Blackwell 的最先进 AI 芯片赴华。但利空未发酵成踩踏：财长 Bessent 同日宣布中美关税休战延至 2027-07-10 对冲风险偏好，特朗普又保留"执行细节由总统定"的弹性。三大指数小幅翻红（道指 <strong class="up">+0.86%</strong>、标普 <strong class="up">+0.71%</strong>、纳指 <strong class="up">+0.63%</strong>），板块呈避险内部结构：11 大板块全绿，但被禁令直接波及的科技 <strong class="up">XLK +0.45%</strong> 全场最弱、半导体 <strong class="down">SMH −0.67%</strong> 是唯一收绿的大类且技术面死叉破位；防御与价值承接买盘，地产 <strong class="up">XLRE +1.19%</strong>、通信 <strong class="up">XLC +1.21%</strong>、金融 <strong class="up">XLF +1.04%</strong> 领涨。广度健康——等权 <strong class="up">RSP +0.83%</strong> 微胜市值加权 <strong class="up">SPY +0.79%</strong>。VIX 塌至 <strong class="down">14.82</strong>（−5.48%）、恐惧贪婪 <strong>54.3</strong> 中性，但低波动很大程度是机构休假+机械买盘+薄市挤压，而非风险真正解除。</div>
+
+      <div class="chart-card">
+        <div class="block-title">主追踪当日涨跌（%）</div>
+        <!-- 7 项主追踪；最大|涨跌|=BTC −2.05%；标尺 ±3%（向上取整）；data-w = |%| ÷ 3 × 50 -->
+        <div class="bar-row"><span class="lbl">道琼斯<span class="tk">^DJI</span></span><span class="bar-track"><span class="bar pos" data-w="14.3"></span></span><span class="val up">+0.86%</span></div>
+        <div class="bar-row"><span class="lbl">黄金<span class="tk">GC=F</span></span><span class="bar-track"><span class="bar pos" data-w="13.0"></span></span><span class="val up">+0.78%</span></div>
+        <div class="bar-row"><span class="lbl">标普 500<span class="tk">^GSPC</span></span><span class="bar-track"><span class="bar pos" data-w="11.8"></span></span><span class="val up">+0.71%</span></div>
+        <div class="bar-row"><span class="lbl">纳斯达克综合<span class="tk">^IXIC</span></span><span class="bar-track"><span class="bar pos" data-w="10.5"></span></span><span class="val up">+0.63%</span></div>
+        <div class="bar-row"><span class="lbl">罗素 2000<span class="tk">^RUT</span></span><span class="bar-track"><span class="bar pos" data-w="7.8"></span></span><span class="val up">+0.47%</span></div>
+        <div class="bar-row"><span class="lbl">半导体<span class="tk">SMH</span></span><span class="bar-track"><span class="bar neg" data-w="11.2"></span></span><span class="val down">−0.67%</span></div>
+        <div class="bar-row"><span class="lbl">比特币<span class="tk">BTC</span></span><span class="bar-track"><span class="bar neg" data-w="34.2"></span></span><span class="val down">−2.05%</span></div>
+        <div class="chart-note">最大变动 BTC −2.05%（标尺 ±3%）；三大指数靠关税休战对冲芯片禁令、小幅翻红，黄金避险走强，半导体直面出口禁令独自收绿，比特币随高 beta 风险资产于年末薄市走弱。</div>
+      </div>
+
+      <div class="tbl-wrap"><table>
+        <thead><tr><th>名称</th><th>代码</th><th>收盘</th><th>涨跌幅</th><th>备注 / 驱动</th></tr></thead>
+        <tbody>
+          <tr><td>道琼斯</td><td class="num">^DJI</td><td class="num"><strong>50,539.15</strong></td><td class="num up"><strong>+0.86%</strong></td><td>全场最强，价值/金融/地产权重拉动；价略低于 MA50(50,957)/MA200(50,878)、纠缠；RSI 54.0；距 52 周高（54,744）−7.7%</td></tr>
+          <tr><td>标普 500</td><td class="num">^GSPC</td><td class="num"><strong>7,430.93</strong></td><td class="num up"><strong>+0.71%</strong></td><td>稳站 MA50(7,406)/MA200(7,391) 之上，结构最健康；防御板块领涨；RSI 57.1；距 52 周高（7,845）−5.3%</td></tr>
+          <tr><td>纳斯达克综合</td><td class="num">^IXIC</td><td class="num"><strong>25,187.15</strong></td><td class="num up"><strong>+0.63%</strong></td><td>科技权重受芯片禁令压制、涨幅垫后；收于 MA50(24,857)上方、略低于 MA200(25,320)；RSI 57.7；距 52 周高（27,723）−9.1%</td></tr>
+          <tr><td>罗素 2000</td><td class="num">^RUT</td><td class="num"><strong>2,701.40</strong></td><td class="num up"><strong>+0.47%</strong></td><td>小盘跟涨但最弱，高利率压制未解</td></tr>
+          <tr><td>半导体 SMH</td><td class="num">SMH</td><td class="num"><strong>448.65</strong></td><td class="num down"><strong>−0.67%</strong></td><td>全场唯一收绿，直面对华出口禁令；MA50(477)&lt;MA200(529) 死叉已破位、价远低于两线；RSI 48.7；距 52 周高（671.83）−33.2%</td></tr>
+          <tr><td>黄金期货</td><td class="num">GC=F</td><td class="num"><strong>$3,646.70</strong></td><td class="num up"><strong>+0.78%</strong></td><td>高利率+地缘不确定下避险买盘，站稳 $3,600 上方</td></tr>
+          <tr><td>比特币现货</td><td class="num">BTC/USD</td><td class="num"><strong>46,998.79</strong></td><td class="num down"><strong>−2.05%</strong></td><td>随高 beta 风险资产走弱，年末流动性薄</td></tr>
+        </tbody>
+      </table></div>
+
+      <div class="block">
+        <div class="block-title">当日盘面综述</div>
+        <p>今日（12-24，周四）是平安夜半日交易（13:00 ET 提前收盘），成交极度清淡、机构人员多数休假，被动 ETF 占合并成交量比例显著抬升、单笔冲击被放大——这是解读今日所有价格信号时必须先打的折扣。表层上三大指数小幅收涨、VIX 塌至 14.82（−5.48%），但驱动来自多条催化的拉锯：</p>
+        <p>① <strong>芯片禁令靴子落地——核心</strong>：特朗普确认将签署《出口管制现代化法案》（国会 331-0 全票通过），禁售含 NVDA Blackwell 在内的最先进 AI 芯片赴华；但他同时自曝该法"可能大幅拉低芯片股、引发贸易战"，并保留"执行细节由总统定"的弹性（对华最高端放行口径仍为 H200）。<br>② <strong>关税休战对冲</strong>：财长 Bessent 同日宣布中美关税休战延长至 2027-07-10，风险偏好获对冲式支撑，是指数翻红的主要承托。<br>③ <strong>避险内部结构</strong>：11 大板块全数收涨，但被禁令直接波及的科技 <strong class="up">XLK +0.45%</strong> 全场最弱、半导体 <strong class="down">SMH −0.67%</strong> 独自收绿；防御与价值承接——金融 <strong class="up">XLF +1.04%</strong>、地产 <strong class="up">XLRE +1.19%</strong>、医疗 <strong class="up">XLV +0.96%</strong> 领涨。<br>④ <strong>广度健康</strong>：等权 <strong class="up">RSP +0.83%</strong> 微胜市值加权 <strong class="up">SPY +0.79%</strong>，上涨并非少数权重股独撑，而是薄市下的普涨。<br>换言之，今日是"大盘靠关税休战+薄市上行、半导体独自消化芯片禁令"的分叉盘面；低波动更多是假期流动性挤压的结果，而非风险真正解除——高盛已将年末 Santa rally 定性为"轧空而非基本面"。</p>
+      </div>
+
+      <div class="block">
+        <div class="block-title">板块轮动 · 当日 GICS 主要板块 ETF 涨跌</div>
+        <div class="sector-grid">
+          <div class="sector-row">
+            <div class="sector-tile" style="--accent:var(--green)">
+              <div class="sc-name">通信服务</div>
+              <div class="sc-pct">+1.21%</div>
+              <div class="sc-desc">⭐ 居首：GOOGL/META 权重拉动</div>
+            </div>
+            <div class="sector-tile" style="--accent:var(--green)">
+              <div class="sc-name">房地产</div>
+              <div class="sc-pct">+1.19%</div>
+              <div class="sc-desc">防御轮动 + 利率当日走平受益</div>
+            </div>
+            <div class="sector-tile" style="--accent:var(--green)">
+              <div class="sc-name">金融</div>
+              <div class="sc-pct">+1.04%</div>
+              <div class="sc-desc">价值轮动，银行/券商普涨</div>
+            </div>
+            <div class="sector-tile" style="--accent:var(--green)">
+              <div class="sc-name">医疗</div>
+              <div class="sc-pct">+0.96%</div>
+              <div class="sc-desc">防御属性受青睐</div>
+            </div>
+          </div>
+          <div class="sector-row">
+            <div class="sector-tile" style="--accent:var(--green)">
+              <div class="sc-name">能源</div>
+              <div class="sc-pct">+0.88%</div>
+              <div class="sc-desc">油价小跌但油企跟随大盘走强</div>
+            </div>
+            <div class="sector-tile" style="--accent:var(--green)">
+              <div class="sc-name">公用事业</div>
+              <div class="sc-pct">+0.78%</div>
+              <div class="sc-desc">防御 + 核电情绪外溢</div>
+            </div>
+            <div class="sector-tile" style="--accent:var(--green)">
+              <div class="sc-name">可选消费</div>
+              <div class="sc-pct">+0.52%</div>
+              <div class="sc-desc">偏弱，TSLA 小跌拖累</div>
+            </div>
+            <div class="sector-tile" style="--accent:var(--green)">
+              <div class="sc-name">科技</div>
+              <div class="sc-pct">+0.45%</div>
+              <div class="sc-desc">⚠️ 全场最弱：芯片出口禁令压制</div>
+            </div>
+          </div>
+        </div>
+        <p style="font-size:13px;color:var(--subink);margin-top:4px;">今日 11 大板块全数收涨，但内部呈典型避险结构：领涨——通信 XLC +1.21%、房地产 XLRE +1.19%、金融 XLF +1.04%、医疗 XLV +0.96%、能源 XLE +0.88%、材料 XLB +0.85%、公用 XLU +0.78%、必需消费 XLP +0.72%、工业 XLI +0.65%、可选消费 XLY +0.52%；垫后——科技 XLK +0.45%。防御（地产/医疗/公用）与价值（金融）领先、成长（科技/可选消费）落后，与"芯片禁令压科技、关税休战托风险偏好"的主线完全吻合。</p>
+      </div>
+
+      <div class="chart-card" id="klineCard">
+        <div class="block-title" style="color:#fff;">日线 K 线 · 真实行情</div>
+        <div class="kline-tabs" id="klineTabs">
+          <button class="ktab active" data-k="GSPC">标普 500</button>
+          <button class="ktab" data-k="IXIC">纳斯达克</button>
+          <button class="ktab" data-k="DJI">道琼斯</button>
+          <button class="ktab" data-k="SMH">半导体 SMH</button>
+        </div>
+        <div id="kline" style="height:520px;"></div>
+        <div class="chart-fallback" id="klineFallback" hidden>📡 K 线图需联网加载（图表库未能从 CDN 获取）。本页文字与表格内容不受影响。</div>
+        <div class="chart-note">数据来源：Yahoo Finance · 截至 2026-12-24 收盘 · 拖动下方滑块缩放区间</div>
+      </div>
+
+      <p class="src">来源：Yahoo Finance v8 API（指数/SMH 12/24 收盘）· <a href="https://stockanalysis.com/etf/" target="_blank" rel="noopener">StockAnalysis 板块 ETF</a></p>
+    </section>
+
+    <!-- ===== 技术面与资金面 ===== -->
+    <section class="page" id="page-tech">
+      <div class="page-head">
+        <span class="sec-no">III / TECHNICALS &amp; FLOWS</span>
+        <h2>技术面与资金面</h2>
+        <div class="desc">纳指 25,187 +0.63% RSI 57.7 · 标普 7,431 +0.71% RSI 57.1 · 道指 50,539 +0.86% RSI 54.0 · SMH 448.65（−0.67%）RSI 48.7 · VIX 14.82（−5.48%）· 广度 RSP−SPY +0.04pp</div>
+      </div>
+
+      <div class="chart-card" id="cockpitCard" hidden>
+        <div class="block-title" style="color:#fff;">技术面仪表盘 · 情绪与动能</div>
+        <div class="cockpit-grid">
+          <div class="cockpit-cell"><div class="cp-gauge" id="gVIX"></div><div class="cp-label">VIX</div><div class="cp-note">14.82 · −5.48%——塌至极低水位，薄市挤压多于风险解除</div></div>
+          <div class="cockpit-cell"><div class="cp-gauge" id="gFG"></div><div class="cp-label">恐惧贪婪指数</div><div class="cp-note">54.3 · 中性区——情绪不偏不倚，假期交投平静</div></div>
+          <div class="cockpit-cell"><div class="cp-gauge" id="gRSI"></div><div class="cp-label">标普 RSI(14)</div><div class="cp-note">57.1 中性偏多；纳指 57.7、道指 54.0，SMH 48.7 最弱</div></div>
+          <div class="cockpit-cell"><div class="cp-gauge" id="gBR"></div><div class="cp-label">广度(RSP−SPY)</div><div class="cp-note">+0.04pp · RSP +0.83%，SPY +0.79%——薄市下普涨、广度健康</div></div>
+                </div>
+      </div>
+
+      <div class="stat-grid">
+        <div class="stat"><div class="k">VIX 恐慌指数</div><div class="v down">14.82</div><div class="d">−5.48%——恐慌指数塌至极低水位；但须对假期薄市打折，低波动很大程度是机构休假、机械买盘与薄市挤压的结果，而非风险真正定价出清。</div></div>
+        <div class="stat"><div class="k">CNN 恐惧贪婪指数</div><div class="v">54.3</div><div class="d">「中性」区间（54.3）——情绪不偏不倚，与 VIX 的"极低"形成温和背离，印证"低波动≠高亢贪婪"，更像假期的交投平静。</div></div>
+        <div class="stat"><div class="k">标普 RSI(14)</div><div class="v up">57.1</div><div class="d">中性偏多；四大标的 RSI 落在 48.7–57.7（纳指 57.7、标普 57.1、道指 54.0、SMH 48.7 最弱），无一超买超卖——半导体是全场唯一动量不足者。</div></div>
+        <div class="stat"><div class="k">广度 RSP−SPY</div><div class="v up">+0.04pp</div><div class="d">等权重 RSP（+0.83%）微胜市值加权 SPY（+0.79%），差值 <strong>+0.04pp</strong> 为正——今日上涨是薄市下的普涨、广度健康，并非少数权重股独撑。</div></div>
+            </div>
+
+      <div class="block">
+        <div class="block-title">A · 技术指标（各指数均线与 RSI 读数）</div>
+        <div class="techviz">
+
+          <div class="tcard">
+            <div class="tchart" id="tv-DJI"></div>
+            <div class="tinfo">
+              <div class="tname">道琼斯 <span class="ttk">^DJI</span> <span class="tchg up">+0.86%</span></div>
+              <div class="tchips"><span><b>全场最强、价值权重拉动</b></span><span>价在 MA50（50,957)/MA200（50,878）下</span><span>RSI 54.0 居中</span><span>距 52 周高（54,744）−7.7%</span></div>
+              <div class="ttxt">收 50,539.15，+0.86%；价值/金融/地产权重拉动领涨大盘，价格仍在 MA50（50,957）与 MA200（50,878）之下、距 MA50 −0.8%，在两条均线附近纠缠，MA50 仍略高于 MA200（金叉结构未破）；RSI 54.0 居中；距 52 周高（54,744）−7.7%。</div>
+            </div>
+          </div>
+
+          <div class="tcard">
+            <div class="tchart" id="tv-GSPC"></div>
+            <div class="tinfo">
+              <div class="tname">标普 500 <span class="ttk">^GSPC</span> <span class="tchg up">+0.71%</span></div>
+              <div class="tchips"><span><b>结构最健康、回撤最浅</b></span><span>价在 MA50（7,406）/MA200（7,391）上</span><span>RSI 57.1 中性偏多</span><span>距 52 周高（7,845）−5.3%</span></div>
+              <div class="ttxt">收 7,430.93，+0.71%；是四者中结构最健康的——稳站 MA50（7,406）与 MA200（7,391）之上、距 MA50 +0.3%，MA50 高于 MA200（金叉）；RSI 57.1 中性偏多；下方支撑看整数关口 7,400 与 MA50 的叠加区，上方阻力看 52 周高 7,845；距 52 周高 −5.3%，四标的中回撤最浅。</div>
+            </div>
+          </div>
+
+          <div class="tcard">
+            <div class="tchart" id="tv-IXIC"></div>
+            <div class="tinfo">
+              <div class="tname">纳斯达克综合 <span class="ttk">^IXIC</span> <span class="tchg up">+0.63%</span></div>
+              <div class="tchips"><span><b>收复 MA200 是转强关键</b></span><span>收 MA50（24,857）上、MA200（25,320）下</span><span>RSI 57.7 中性偏多</span><span>距 52 周高（27,723）−9.1%</span></div>
+              <div class="ttxt">收 25,187.15，+0.63%；科技权重受芯片禁令压制、涨幅垫后，价格收于 MA50（24,857）上方、但仍略低于 MA200（25,320），卡在 50/200 日线之间（MA50 已低于 MA200）；RSI 57.7 中性偏多；距 52 周高（27,723）−9.1%，距 52 周低（20,690）+21.7%。短期阻力即 MA200 25,320，下方支撑看 25,000 整数关口与 MA50（24,857）。</div>
+            </div>
+          </div>
+
+          <div class="tcard">
+            <div class="tchart" id="tv-SMH"></div>
+            <div class="tinfo">
+              <div class="tname">半导体 <span class="ttk">SMH</span> <span class="tchg down">−0.67%</span></div>
+              <div class="tchips"><span><b>全场唯一收绿、已破位</b></span><span>死叉 MA50（477）&lt;MA200（529）</span><span>RSI 48.7 四标的最弱</span><span>距 52 周高（671.83）−33.2%</span></div>
+              <div class="ttxt">收 448.65，−0.67%；直面对华芯片出口禁令、全场唯一收绿，价格远低于 MA50（477）与 MA200（529），MA50 在 MA200 下方的死叉结构明确、现价低于 MA200 逾 15%，是明确的破位结构；RSI 48.7 为四标的最弱；距 52 周高（671.83）−33.2%，回撤远深于三大指数；MA50 477 转为上方阻力，能否放量收复是半导体能否企稳的技术风向标，下方极端目标看 52 周低 359.86。</div>
+            </div>
+          </div>
+
+        </div>
+        <div class="tlegend"><span class="lg-px">━ 收盘价</span><span class="lg-50">━ MA50</span><span class="lg-200">━ MA200</span><span class="lg-cap">· 近 50 个交易日 · 悬停查值</span></div>
+      </div>
+
+      <div class="block">
+        <div class="block-title">B · 波动率与情绪</div>
+        <ul>
+          <li><strong>VIX</strong>：收 <strong>14.82</strong>（−5.48%）——恐慌指数塌至极低水位，表面风险偏好高涨；但需对假期薄市打折，低波动很大程度是机构休假、期权机械买盘与薄市挤压的结果，而非风险真正定价出清。</li>
+          <li><strong>CNN 恐惧贪婪指数</strong>：当日读数 <strong>54.3 · 中性</strong>——情绪不偏不倚，与 VIX 的"极低"形成温和背离，印证"低波动≠高亢贪婪"，更像假期的交投平静。</li>
+          <li><strong>市场广度（RSP−SPY）</strong>：等权重 RSP（+0.83%）微胜市值加权 SPY（+0.79%），差值 <strong>+0.04pp</strong> 为正——今日上涨是薄市下的普涨、广度健康。</li>
+        </ul>
+      </div>
+
+      <div class="block">
+        <div class="block-title">C · 资金面与机构持仓</div>
+        <ul>
+          <li><strong>高盛 prime / CTA</strong>：标普 CTA 的预期买入压力已从 106 亿美元骤降至 12 亿美元（−88%），机械买盘的边际支撑显著衰减。</li>
+          <li><strong>Dealer Gamma（GEX）</strong>：交易商处净 short gamma <strong>38 亿美元</strong>、集中在 12/31 到期合约，年末钉锚效应强，SPX 的 gamma flip 上轨 7,460。</li>
+          <li><strong>年末流动性结构</strong>：高盛将本轮 Santa rally 定性为"本质是轧空而非基本面驱动"，CTA/风险平价/期权机械买盘/回购四大支撑柱预计 1 月初同步退场。</li>
+          <li><strong>利率背景（加息环境）</strong>：12-9 FOMC 已加息 25bp 至 4.00–4.25%、1-27 再加概率 85%；10Y <strong>5.028%</strong>（基本持平）稳守 5% 上方、30Y <strong>5.432%</strong>（+1bp）。higher-for-longer 底色对长久期 AI 成长股折现持续施压，是今日价值/防御跑赢科技的共同利率背景。</li>
+        </ul>
+      </div>
+
+      <div class="block">
+        <div class="block-title">D · 关键到期与交割日历</div>
+        <ul>
+          <li><strong>季度四巫日（Quad Witching）</strong>：12/19（上周五）已完成——2026 年最后一次重大流动性事件；到期后至年末进入低流动性区间。1 月无四巫日，下次季度四巫日为 <strong>2027/03/19</strong>。</li>
+          <li><strong>年末低流动性 + 短 gamma</strong>：12/24 为平安夜半日交易、12/25 休市，叠加 12/31 的 38 亿美元短 gamma 集中到期，年末薄流动性下单日波动可能被放大；下一个月度 OpEx 为 2027 年 1 月第三个周五（1/16）。</li>
+        </ul>
+      </div>
+      <p class="src">来源：Yahoo Finance v8 API（RSI/MA 实算）· RSP/SPY 真实收盘 · 12/24 · CNN 恐惧贪婪指数 · 高盛 prime 资金面</p>
+    </section>
+
+    <!-- ===== 宏观·地缘 ===== -->
+    <section class="page" id="page-macro">
+      <div class="page-head">
+        <span class="sec-no">IV / MACRO &amp; GEOPOLITICS</span>
+        <h2>宏观 · 地缘</h2>
+        <div class="desc">特朗普确认将签署对华 AI 芯片出口禁令 · 中美关税休战延至 2027-07-10 对冲 · 中国权衡稀土反制（传闻）· 初请 181K、核心 PCE 3.4% · 10Y 5.028%、30Y 5.432%、DXY 106.06（−0.29%）· 天然气 −11.80% · 黄金 +0.78%</div>
+      </div>
+
+      <div class="block" style="padding-bottom:8px;">
+        <div class="block-title">⭐ 宏观综述（芯片禁令确认落地是当日方向开关，被关税休战对冲，鹰派利率压顶）</div>
+        <div class="callout callout-gold"><strong>核心读法：</strong>当日政策/宏观呈多主线拉锯——① <strong>芯片禁令靴子落地（当日方向焦点）</strong>：特朗普确认将签署《出口管制现代化法案》（国会 331-0 全票通过），禁售含 NVDA Blackwell 的最先进 AI 芯片赴华，续压半导体（SMH <strong class="down">−0.67%</strong> 全场唯一收绿）；但其保留"执行细节由总统定"弹性、对华放行口径仍为 H200，利空未发酵成踩踏。② <strong>关税休战对冲</strong>：财长 Bessent 宣布中美关税休战延至 2027-07-10，是指数翻红主要承托。③ <strong>鹰派利率（主锚）</strong>：12-9 FOMC 已加息至 4.00–4.25%、1-27 再加概率 85%，10Y 收 <strong>5.028%</strong>、30Y 5.432% 高企，higher-for-longer 压制长久期成长股。④ <strong>数据偏紧</strong>：初请 <strong>181K</strong>（好于预期）、核心 PCE 同比 <strong class="up">3.4%</strong> 高于预期，通胀黏性强化加息逻辑。</div>
+
+        <div class="gtl">
+          <div class="gtl-item gtl-hot"><span class="gtl-dot"></span><div class="gtl-time">已证实 · 当日方向开关</div><div class="gtl-body"><strong>特朗普确认将签署《出口管制现代化法案》</strong>——国会 331-0 全票通过，禁售含 NVDA Blackwell 在内的最先进 AI 芯片赴华、扩至制造设备；特朗普称"不会否决"，但警告该法"可能大幅拉低芯片股、引发贸易战"，并称"很多细节由总统决定"（保留执行弹性），对华放行最高端口径仍为 H200——执行弹性是利空未发酵成踩踏的关键缓冲 <span class="tag tag-fact">已证实</span></div></div>
+          <div class="gtl-item gtl-hot"><span class="gtl-dot"></span><div class="gtl-time">已证实 · 对冲利好</div><div class="gtl-body"><strong>中美关税休战延长至 2027-07-10</strong>——财长 Bessent 与 USTR Greer 宣布由原定 2027-01-10 到期延长六个月，中方暂停稀土出口管制、美方降部分关税作为对价；这是今日风险偏好获得对冲式支撑、指数翻红的直接来源 <span class="tag tag-fact">已证实</span></div></div>
+          <div class="gtl-item"><span class="gtl-dot"></span><div class="gtl-time">传闻 · 未证实</div><div class="gtl-body"><strong>中国权衡扩大稀土出口管制反制</strong>——路透社援引匿名知情人称中国正考虑将稀土管制延伸至含中国稀土成分的外国设备，作为对芯片法案的反制；北京尚无官方确认。多家美企稀土磁铁一年期通用许可证已于 11 月到期、续期悬而未决（已证实） <span class="tag tag-rumor">传闻</span></div></div>
+          <div class="gtl-item"><span class="gtl-dot"></span><div class="gtl-time">已证实 · 当日数据</div><div class="gtl-body"><strong>初请失业金 181K（好于预期 188K）、核心 PCE 同比 3.4%（高于预期 3.3%）</strong>——劳动力市场仍偏紧、通胀黏性强，共同强化鹰派 Fed 的加息逻辑 <span class="tag tag-fact">已证实</span></div></div>
+        </div>
+      </div>
+
+      <div class="block" style="padding-bottom:8px;">
+        <div class="block-title">经济数据 · 初请好于预期，核心 PCE 高于预期、通胀黏</div>
+        <div class="tbl-wrap" style="border:none;margin-bottom:6px;"><table>
+          <thead><tr><th>指标</th><th>实际值</th><th>预期</th><th>前值</th><th>看点</th></tr></thead>
+          <tbody>
+            <tr><td>初请失业金（至 12/19 周）</td><td class="num up"><strong>181K</strong></td><td class="num">188K</td><td class="num">195K</td><td>大幅好于预期，劳动力市场仍偏紧</td></tr>
+            <tr><td>核心 PCE（11 月同比）</td><td class="num up"><strong>3.4%</strong></td><td class="num">3.3%</td><td class="num">3.3%</td><td>⚠️ 高于预期，通胀黏性支撑再加息</td></tr>
+          </tbody>
+        </table></div>
+        <p style="font-size:13px;color:var(--subink);margin-top:2px;">今日数据共同指向"higher-for-longer"：<strong>初请失业金 181K</strong> 大幅好于预期 188K、劳动力市场仍偏紧；<strong>核心 PCE 同比 3.4%</strong> 高于预期 3.3%、为近期高点，印证通胀黏性强。通胀背景上，最新 CPI 同比 3.7%、PPI 同比 5.7%（前值 6.3%）绝对水平仍显著高于 Fed 2% 目标——这是 10Y 钉在 5% 上方、Fed 处于加息周期的根本原因。本周无非农（下次 2027/01/08）、无信心指数重要场次。</p>
+      </div>
+
+      <div class="block" style="padding-bottom:8px;">
+        <div class="block-title">美联储 / 货币政策 · 12/9 加息 25bp 至 4.00–4.25% · 沃什偏鹰 · 下次 1/26–27</div>
+        <div class="callout" style="margin-bottom:8px;"><strong>⭐ 鹰派加息是高利率环境的货币底色：</strong>美联储 12/9 <strong>全票加息 25bp</strong> 至 4.00–4.25%（2026 年第二次加息）。现任主席 <strong>Kevin Warsh（凯文·沃什）</strong>偏鹰——12/9 记者会强调"货币政策的执行是独立的"（回应特朗普施压）、称"通胀形势没有恶化"但坚持"及时回到 2%"；12 月点阵图显示多数委员预期 2027 年再加息两次合计 50bp、2028–2029 才开始降息。核心 PCE 3.4% 的黏性坐实"higher for longer"——10Y 今日守在 <strong>5.028%</strong>、5% 整数关口上方，长端高位直接压制高估值成长。下次 FOMC 为 2027/1/26–27。</div>
+        <div class="tbl-wrap" style="border:none;margin-bottom:6px;"><table>
+          <thead><tr><th>维度</th><th>内容</th></tr></thead>
+          <tbody>
+            <tr><td>12 月决议（12/9）</td><td><strong>加息 25bp 至 4.00–4.25%</strong>，全票通过</td></tr>
+            <tr><td>主席立场</td><td>Kevin Warsh 偏鹰——强调政策独立、坚持及时回到 2% 目标</td></tr>
+            <tr><td>下次会议预期</td><td>2027/1/26–27 FOMC；FedWatch 计入 85% 再加息概率，1/27 14:00 ET 宣布</td></tr>
+          </tbody>
+        </table></div>
+      </div>
+
+      <div class="block" style="padding-bottom:8px;">
+        <div class="block-title">利率与汇率 · 10Y 5.028%（持平）· 30Y 5.432%（+1bp）· DXY 106.06（−0.29%）</div>
+        <div class="tbl-wrap" style="border:none;margin-bottom:6px;"><table>
+          <thead><tr><th>标的</th><th>数值</th><th>变化</th></tr></thead>
+          <tbody>
+            <tr><td>10Y 美债</td><td class="num"><strong>5.028%</strong></td><td>基本持平</td></tr>
+            <tr><td>30Y 美债</td><td class="num"><strong>5.432%</strong></td><td class="up">+1bp</td></tr>
+            <tr><td>美元指数 DXY</td><td class="num"><strong>106.06</strong></td><td class="down">−0.29%</td></tr>
+          </tbody>
+        </table></div>
+        <p style="font-size:13px;color:var(--subink);margin-top:2px;"><strong>10Y 钉在 5.028%</strong>、稳在 5% 整数关口上方，30Y 5.432% 长端高位；在加息周期 + 1-27 再加息概率 85% 的定价下，higher-for-longer 对长久期 AI 成长股（尤其高估值半导体/软件）折现估值构成持续压制，也是今日价值/防御跑赢科技的宏观底色。美元 DXY 小跌 0.29% 至 106.06，对出口型跨国企业与大宗商品略偏利好，但仍处相对高位、未改美元强势基调。</p>
+      </div>
+
+      <div class="block" style="padding-bottom:8px;">
+        <div class="block-title">大宗商品（WTI $80.93 −0.44% · Brent $88.22 −2.68% · 黄金 $3,646.70 +0.78% · 白银 +3.12% · 天然气 −11.80%）</div>
+        <div class="tbl-wrap" style="border:none;margin-bottom:6px;"><table>
+          <thead><tr><th>品种</th><th>价格</th><th>涨跌幅</th><th>驱动</th></tr></thead>
+          <tbody>
+            <tr><td><strong>原油 WTI</strong></td><td class="num"><strong>$80.93</strong></td><td class="num down"><strong>−0.44%</strong></td><td>小幅回落，伊朗地缘溢价短暂缓释</td></tr>
+            <tr><td><strong>Brent 原油</strong></td><td class="num"><strong>$88.22</strong></td><td class="num down"><strong>−2.68%</strong></td><td>跌幅更深，供应担忧边际缓和</td></tr>
+            <tr><td><strong>黄金 (GC=F)</strong></td><td class="num"><strong>$3,646.70</strong></td><td class="num up"><strong>+0.78%</strong></td><td>高利率+地缘不确定下避险买盘，站稳 $3,600</td></tr>
+            <tr><td><strong>白银 (SI=F)</strong></td><td class="num"><strong>$42.75</strong></td><td class="num up"><strong>+3.12%</strong></td><td>工业+避险双属性共振</td></tr>
+            <tr><td><strong>天然气</strong></td><td class="num"><strong>$3.12</strong></td><td class="num down"><strong>−11.80%</strong></td><td>暖冬预报 + 库存过剩双杀</td></tr>
+          </tbody>
+        </table></div>
+        <p style="font-size:13px;color:var(--subink);margin-top:2px;"><strong class="down">天然气单日暴跌 11.80%</strong> 是今日大宗最大异动，驱动来自两条催化：主流天气模型隔夜同步走暖，预报 1 月 1–15 日美国北部大范围气温高于季节均值、取暖需求骤降；EIA 周报（截至 12/19）显示地下储气量超过近五年同期最高值 98 Bcf、供给高悬。此跌与股市主线弱相关，更多是能源商品自身的天气/库存逻辑。<strong class="up">黄金 +0.78%、白银 +3.12%</strong> 同涨则反映高利率+地缘不确定下的避险与贵金属配置需求；铜（+1.89%）当日未触及展示阈值。</p>
+      </div>
+
+      <div class="block" style="padding-bottom:8px;">
+        <div class="block-title">地缘政治（对华 AI 芯片禁令 · 关税休战延长 · 稀土反制传闻 · 伊朗）</div>
+        <ul>
+          <li>⭐ <strong>对华 AI 芯片出口禁令确认落地（已证实 · 当日核心）</strong>：国会两院以 331-0 全票通过《2026 出口管制现代化法案》，针对 AI 芯片及制造设备对华出口；特朗普 12/24 确认将签署、表示"不会否决"，但警告该法"可能大幅拉低芯片股、引发大规模贸易战"，并称"很多细节仍由总统决定"（暗示执行层面保留弹性），美方愿售华最高端口径为 H200。黄仁勋 12 月初国会作证称 Nvidia 芯片被非法转运至中国，直接推动了本次立法 <span class="tag tag-fact">已证实</span></li>
+          <li><strong>中美关税休战延长（已证实）</strong>：财长 Bessent 与 USTR Greer 宣布中美关税休战由原定 2027-01-10 到期延长至 <strong>2027-07-10</strong>（延六个月），中方暂停稀土出口管制、美方降部分关税作为对价——今日风险偏好获得对冲式支撑的直接来源 <span class="tag tag-fact">已证实</span></li>
+          <li><strong>中国稀土反制（传闻 · 未证实）</strong>：路透社援引匿名知情人称中国正权衡扩大稀土出口管制作为反制、可能延伸至含中国稀土成分的外国设备；北京尚无官方确认。多家美企稀土磁铁一年期通用许可证已于 11 月到期、续期悬而未决（已证实） <span class="tag tag-rumor">传闻</span></li>
+          <li><strong>中东 / 伊朗（已证实）</strong>：美国财政部 12 月下旬宣布新一轮制裁、打击伊朗原油出口航运网络；特朗普 12/22–23 表态"近期不考虑进一步对伊军事行动"，地区油价风险溢价短暂缓释，但航运安全担忧仍维持结构性升水 <span class="tag tag-fact">已证实</span></li>
+        </ul>
+      </div>
+
+      <p class="src">来源：Yahoo Finance v8（商品/利率 12/24 收盘）· Axios/Reuters（芯片出口管制 / 稀土）· CNBC（FOMC/FedWatch）· FXEmpire/EIA（天然气）· stockanalysis（数据日历）</p>
+    </section>
+
+    <!-- ===== 财报 ===== -->
+    <section class="page" id="page-earnings">
+      <div class="page-head">
+        <span class="sec-no">V / EARNINGS</span>
+        <h2>财报</h2>
+        <div class="desc">追踪标的今日无盘前/盘中/今晚盘后财报（平安夜节前空档）· 上一交易日盘后亦无 · 追踪标的之外的 AI 公司无财报暴动 · 下一波重磅财报 1/27 起（MSFT / META / AAPL）</div>
+      </div>
+
+      <div class="callout callout-gold"><strong>⭐ 节前财报空档：</strong>平安夜半日市，追踪的 61 家重点公司在上一交易日（12/23）盘后、今日盘前/盘中、以及今晚盘后<strong>均无财报发布</strong>；追踪标的之外的 AI 公司近一两日亦无盘后 ≥±5% 的财报暴动（12/23 盘后仅 KB Home 等非 AI 公司）。下一波重磅财报要等到 1 月下旬 Q4 季报季——1/27 一周 MSFT/META、1/28 苹果、2 月初 GOOGL/AMZN。</div>
+
+      <!-- 超大厂 Capex 前瞻 -->
+      <div class="block">
+        <div class="block-title">🏗️ 超大厂 Capex 前瞻 · AI 链景气的下季锚</div>
+        <p style="font-size:13.5px;line-height:1.7;">财报空档期，市场焦点前移至 1 月下旬超大厂的 2027 资本开支指引。<strong>MSFT / META / GOOGL / AMZN</strong> 将在 1/27 至 2/4 一周内集中披露 Capex 展望，这是 AI 算力链（光通信 / 电力 / 数据中心 / 存储）景气度的前瞻锚。在对华最先进芯片出口受限的新背景下，超大厂<strong>本土</strong> Capex 的加减速将成为 AI 链资金面的关键变量——若指引延续高增、AI 链算力需求仍获印证；若因政策不确定性转保守，则对上游供应链构成情绪压力。</p>
+      </div>
+
+      <!-- 财报预告 -->
+      <div class="block">
+        <div class="block-title">财报预告 · 追踪标的 Q4 季报季起点（1/27 起密集）</div>
+        <div class="tbl-wrap"><table>
+          <thead><tr><th>日期(ET)</th><th>公司</th><th>时段</th><th>看点 / 一致预期</th></tr></thead>
+          <tbody>
+            <tr><td>2027/01/27（周三）</td><td><strong>MSFT</strong> 微软</td><td>盘后</td><td>Azure AI 增速、Copilot 商业化、Capex 指引（预计）</td></tr>
+            <tr><td>2027/01/27（周三）</td><td><strong>META</strong></td><td>盘后</td><td>广告收入、AI 基础设施 Capex 展望（预计）</td></tr>
+            <tr><td>2027/01/28（周四）</td><td><strong>AAPL</strong> 苹果</td><td>盘后</td><td>iPhone 17 周期销量、印度产能（预计）</td></tr>
+            <tr><td>2027/02/03（周三）</td><td><strong>GOOGL</strong> 谷歌</td><td>盘后</td><td>云 AI + 广告双引擎（预计）</td></tr>
+            <tr><td>2027/02/04（周四）</td><td><strong>AMZN</strong> 亚马逊</td><td>盘后</td><td>AWS AI、广告、利润率（预计）</td></tr>
+            <tr><td>2027/02/24（周三）</td><td><strong>NVDA</strong> 英伟达</td><td>盘后</td><td>Blackwell 出货、数据中心指引——本季最强催化（预计）</td></tr>
+          </tbody>
+        </table></div>
+        <p style="font-size:13px;color:var(--subink);margin-top:2px;">追踪标的未来 1–2 周暂无财报发布（圣诞/元旦节前空档）；上表列出 Q4 季报季的重磅节点，日期多为历史规律预计、官方尚未定档，1/27 一周进入 megacap 密集期。</p>
+      </div>
+
+      <p class="src">来源：Kiplinger / EarningsWhispers（财报日历）· Yahoo Finance v8 真实收盘（2026-12-24）</p>
+    </section>
+
+    <!-- ===== 重点个股 ===== -->
+    <section class="page" id="page-stocks">
+      <div class="page-head">
+        <span class="sec-no">VI / KEY STOCKS</span>
+        <h2>重点个股</h2>
+        <div class="desc">薄市两只大幅异动：IREN +8.62%（Mackenzie 托管算力里程碑延迟反应）、SMR +5.94%（DOE 拟取消 ALARA 利好 SMR 许可）；Mag7 云厂常驻温和收涨 MSFT +1.40%/GOOGL +1.21%<small> · 61 只中仅 2 只涨跌幅 ≥±5%，上涨 28 家</small></div>
+      </div>
+
+      <div class="spot-strip">
+        <div class="spot-card"><div class="sp-num" style="color:var(--green)">+8.62%</div><div class="sp-cap">IREN · 矿转算力 — 池内最强：12/17 Mackenzie 园区交付首个托管算力（NVIDIA B300）里程碑的延迟反应 + 薄市技术性抄底</div></div>
+        <div class="spot-card"><div class="sp-num" style="color:var(--red)">−3.80%</div><div class="sp-cap">AXTI · 衬底材料 — 池内最弱：芯片出口禁令压制半导体材料/设备链情绪，获利回吐</div></div>
+      </div>
+
+      <p style="font-size:12.5px;color:var(--subink);margin:-4px 2px 14px;">平安夜薄市，追踪标的 61 只今日上涨 28 家、下跌 32 家、持平 1 家（上涨占比 46%），仅 <strong>2 只</strong>大幅异动 ≥±5%——均为年内深跌、低价高波动个股在极薄成交下的弹升：<strong class="up">IREN +8.62%</strong>（矿转算力）、<strong class="up">SMR +5.94%</strong>（小型核电）。Mag7 云厂常驻温和收涨，是大盘压舱石；半导体材料/设备链受芯片禁令情绪压制小幅回吐（<strong class="down">AXTI −3.80%</strong> / <strong class="down">AEHR −3.69%</strong> / <strong class="down">CRDO −2.93%</strong> / <strong class="down">CIEN −2.56%</strong>）。同主线关联、涨幅较温和者：<strong class="up">DELL +2.48%</strong> / <strong class="up">CRWV +2.35%</strong> / <strong class="up">SNOW +1.88%</strong> / <strong class="up">ORCL +1.88%</strong> 随 AI 基础设施情绪走强。</p>
+
+      <!-- 板块一：AI 超大厂（常驻） -->
+      <div class="stock-card">
+        <div class="stock-head"><span class="name">🤖 AI 超大厂 · 云与算力巨头<span>MSFT +1.40% / GOOGL +1.21% / META +0.91% / AMZN +0.35%</span></span></div>
+        <div class="stock-body">
+          <div class="callout callout-navy" style="margin:0 0 16px;"><strong>⭐ 核心：</strong>四家云/Capex 巨头随假期情绪修复温和收涨，是当日大盘的压舱石——<strong class="up">MSFT +1.40%</strong> 组内最强、<strong class="up">GOOGL +1.21%</strong> 受通信板块权重拉动、<strong class="up">META +0.91%</strong>、<strong class="up">AMZN +0.35%</strong> 组内最弱。均无个股级重大催化。NVDA +0.72%、AAPL +0.95% 当日涨幅小于 ±2%，不单列方块。市场焦点在 1 月下旬这四家的 2027 Capex 指引（见财报预告）。</div>
+          <div class="stock-tile-grid">
+            <div class="stock-tile"><div class="st-tkr">MSFT</div><div class="st-pct up">+1.40%</div><div class="st-desc">云/capex</div></div>
+            <div class="stock-tile"><div class="st-tkr">GOOGL</div><div class="st-pct up">+1.21%</div><div class="st-desc">搜索/云</div></div>
+            <div class="stock-tile"><div class="st-tkr">META</div><div class="st-pct up">+0.91%</div><div class="st-desc">社交/AI</div></div>
+            <div class="stock-tile"><div class="st-tkr">AMZN</div><div class="st-pct up">+0.35%</div><div class="st-desc">AWS/零售</div></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 板块二：算力与核电 · 薄市弹升 -->
+      <div class="stock-card">
+        <div class="stock-head"><span class="name">⚡ 算力与核电 · 薄市弹升<span>IREN +8.62% / SMR +5.94%</span></span></div>
+        <div class="stock-body">
+          <div class="callout callout-navy" style="margin:0 0 16px;"><strong>⭐ 核心：</strong>今日仅有的两只触发股，均为年内深跌、低价高波动个股在极薄假期成交下的放大弹升——<strong class="up">IREN +8.62%</strong>（矿转算力，YTD −64%）催化为 12/17 Mackenzie 园区交付首个托管算力（NVIDIA B300）里程碑的延迟反应 + 薄市技术性抄底，无当日新增公司级硬催化；<strong class="up">SMR +5.94%</strong>（小型核电，YTD −79%）受 DOE 12/17 拟议取消 ALARA 辐射安全原则利好 SMR 许可成本带动，核电板块情绪共振。两者持续性须谨慎看待（深读见下）。</div>
+          <div class="stock-tile-grid">
+            <div class="stock-tile"><div class="st-tkr">IREN</div><div class="st-pct up">+8.62%</div><div class="st-desc">矿转算力</div></div>
+            <div class="stock-tile"><div class="st-tkr">SMR</div><div class="st-pct up">+5.94%</div><div class="st-desc">核电/SMR</div></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- IREN 深读卡 -->
+      <div class="deepdive dd-chart-layout">
+        <div class="dd-head"><span class="dd-tkr">IREN · <span class="dd-co">IREN Limited</span> · 算力/矿企转 AI</span><span class="dd-pct up">+8.62%</span></div>
+        <div class="dd-top">
+          <div class="dd-chart" id="dd-IREN"></div>
+          <div class="dd-panel">
+            <div class="dv-title">技术位</div>
+            <div class="dv-row"><span class="dv-k">RSI</span><span class="dv-bar"><i style="width:45%"></i></span><span class="dv-v">44.9 中性偏弱</span></div>
+            <div class="dv-row"><span class="dv-k">MACD</span><span class="dv-bar"><i style="width:44%"></i></span><span class="dv-v">−1.6 / 信号 −2.09（金叉/多头）</span></div>
+            <div class="dv-row"><span class="dv-k">量能</span><span class="dv-bar"><i style="width:42%"></i></span><span class="dv-v">0.83× 20 日均量（常量，未放量）</span></div>
+            <div class="dv-sigs">
+              <div class="dv-sig down"><b>价 13.74 &gt; MA20(13.66)，但 &lt; MA50(18.34)、MA200(38.5)；死叉</b> — MA50&lt;MA200 空头排列，长期趋势深度破位</div>
+              <div class="dv-sig down"><b>距 52 周高(70.71) −80.6%</b> — 近 20 日 swing 支撑 11.07 / 阻力 17.17，Fib50=40.89 距现价极远，深度回撤</div>
+              <div class="dv-sig up"><b>Beta 4.06、年化波动率 109.1%</b> — 追踪标的中波动最极端之一，1 周动量 +4.2%、3 月 −68.9%</div>
+            </div>
+          </div>
+          <div class="dd-legend"><span style="color:#CADCFC">━ 收盘</span><span style="color:#9CC97A">━ MA20</span><span style="color:#E8B339">━ MA50</span><span style="color:#7E8FE6">━ MA200</span></div>
+        </div>
+        <div class="dd-body">
+          <div class="dd-lead">深读 · +8.62%：矿转算力，低价高波动股在薄市下的放大弹升</div>
+          <div class="dd-sec">📊 <b>技术位</b>：收 $13.74，+8.62%。价在 MA20(13.66) 上方但远低于 MA50(18.34) 与 MA200(38.5)，MA50&lt;MA200 死叉破位；RSI 44.9 中性偏弱；MACD −1.6/信号 −2.09；量能 0.83× 20 日均量（常量，未放量）；距 52 周高(70.71) −80.6%；近 20 日 swing 支撑 11.07/阻力 17.17，Fib50=40.89 距现价极远。动量 1 周 +4.2%/1 月 +6.1%/3 月 −68.9%。VAP 日线粗略成交密集区 $11.1–13.0 / $13.0–14.9（非筹码分布）。</div>
+          <div class="dd-sec">🏢 <b>业务与独特性</b>：由比特币矿企转型 AI 云算力，自建数据中心园区（Mackenzie 80MW、低 PUE），以 NVIDIA GPU（B300）提供托管算力与托管 Kubernetes（8 月收购 Mirantis 后的能力）；"自有电力+自建园区+矿转 AI"是其与纯租赁型 Neocloud 的差异点。</div>
+          <div class="dd-sec">🚀 <b>成长性</b>：11 月财报 AI 云收入同比增长 182%，Mackenzie 首位企业客户已上线，算力+比特币双轨并行；AI 基础设施需求是主要增长叙事。</div>
+          <div class="dd-sec">⚠️ <b>风险 + 估值</b>：年化波动率 109.1%、市场 Beta 4.06（相对标普高度放大），典型高波动小市值标的；三季度利息支出 $846M 超过营业利润，AI 基础设施扩张的融资压力是悬顶风险；YTD 仍跌 64%。今日涨幅在薄市下的持续性有待观察，估值倍数快变、不给单点。</div>
+        </div>
+      </div>
+
+      <!-- SMR 深读卡 -->
+      <div class="deepdive dd-chart-layout">
+        <div class="dd-head"><span class="dd-tkr">SMR · <span class="dd-co">NuScale Power</span> · 核电/SMR</span><span class="dd-pct up">+5.94%</span></div>
+        <div class="dd-top">
+          <div class="dd-chart" id="dd-SMR"></div>
+          <div class="dd-panel">
+            <div class="dv-title">技术位</div>
+            <div class="dv-row"><span class="dv-k">RSI</span><span class="dv-bar"><i style="width:41%"></i></span><span class="dv-v">41.3 偏弱</span></div>
+            <div class="dv-row"><span class="dv-k">MACD</span><span class="dv-bar"><i style="width:41%"></i></span><span class="dv-v">−0.42 / 信号 −0.51（金叉/多头）</span></div>
+            <div class="dv-row"><span class="dv-k">量能</span><span class="dv-bar"><i style="width:34%"></i></span><span class="dv-v">0.67× 20 日均量（缩量）</span></div>
+            <div class="dv-sigs">
+              <div class="dv-sig down"><b>价 3.03 &lt; MA20(3.15)、MA50(4.22)、MA200(8.59)；死叉</b> — MA50&lt;MA200 空头排列，深度破位</div>
+              <div class="dv-sig down"><b>距 52 周高(22.29) −86.4%</b> — 近 20 日 swing 支撑 2.56 / 阻力 4.03，Fib50=12.43 距现价极远，极深回撤</div>
+              <div class="dv-sig up"><b>Beta 2.85、年化波动率 103.0%</b> — 高波动投机属性强，1 周动量 +13.1%、3 月 −64.0%</div>
+            </div>
+          </div>
+          <div class="dd-legend"><span style="color:#CADCFC">━ 收盘</span><span style="color:#9CC97A">━ MA20</span><span style="color:#E8B339">━ MA50</span><span style="color:#7E8FE6">━ MA200</span></div>
+        </div>
+        <div class="dd-body">
+          <div class="dd-lead">深读 · +5.94%：小型核电监管利好 + 缩量薄市弹升，持续性有待观察</div>
+          <div class="dd-sec">📊 <b>技术位</b>：收 $3.03，+5.94%。价低于 MA20(3.15)、MA50(4.22) 与 MA200(8.59)，MA50&lt;MA200 死叉深度破位；RSI 41.3 偏弱；MACD −0.42/信号 −0.51；量能 0.67× 20 日均量（缩量）；距 52 周高(22.29) −86.4%；近 20 日 swing 支撑 2.56/阻力 4.03，Fib50=12.43 距现价极远。动量 1 周 +13.1%/1 月 −8.2%/3 月 −64.0%。VAP 日线粗略成交密集区 $8.3–8.7 / $8.7–9.2（非筹码分布）。</div>
+          <div class="dd-sec">🏢 <b>业务与独特性</b>：NuScale Power 是美国小型模块化反应堆（SMR）商业化的领先者，其设计是少数获 NRC 设计认证的轻水堆方案——在 AI 数据中心电力需求爆发背景下，SMR 被视为潜在的稳定基荷清洁电源，这是其叙事核心。</div>
+          <div class="dd-sec">🚀 <b>成长性</b>：DOE 12/17 拟议取消 ALARA 辐射安全原则若落地，有望大幅缩减 SMR 许可成本与周期，是本轮核电板块反弹的直接触发；行业端 MARVEL 微堆本月实现临界也为情绪加分。</div>
+          <div class="dd-sec">⚠️ <b>风险 + 估值</b>：年化波动率 103.0%、Beta 2.85，高波动投机属性强；核心悬念是至今无模块销售合同落地，DOE 规则仍处"拟议"阶段、降本幅度未量化；YTD 跌 79%、股价已跌至 $3。今日涨幅在缩量薄市下持续性有待观察，不给估值单点。</div>
+        </div>
+      </div>
+
+      <div class="callout callout-gold"><strong>📅 板块尾部 · 近期重要事件</strong>：12/25 圣诞休市 · 12/31 年末末日 · 1/4 CES 2027 · 1/8 非农 · 1/27 MSFT/META 财报</div>
+      <p class="src">来源：Yahoo Finance v8 真实收盘（重点公司 + 指数/板块，方向逐一核准）· 催化来自 GlobeNewswire/247WallSt/ANS/FX Leaders · 数据截至 2026 年 12 月 24 日收盘</p>
+    </section>
+
+    <!-- ===== 关键人物 ===== -->
+    <section class="page" id="page-people">
+      <div class="page-head">
+        <span class="sec-no">VII / KEY VOICES</span>
+        <h2>关键人物</h2>
+        <div class="desc">特朗普确认签署芯片禁令、警告贸易战并保留执行弹性 · 财长 Bessent 宣布关税休战延至 2027-07-10、放华最高端为 H200 · 黄仁勋早前作证推动立法 · 奥特曼呼吁设联邦 AI 监管机构</div>
+      </div>
+
+      <div class="tbl-wrap"><table>
+        <thead><tr><th>人物</th><th>平台 / 场合</th><th>核心内容</th><th>涉及板块</th><th>市场影响</th></tr></thead>
+        <tbody>
+          <tr><td><strong>特朗普</strong></td><td>公开表态（12/24）</td><td>确认将签署《出口管制现代化法》、"不会否决"，但警告该法"可能大幅拉低芯片股、引发贸易战"，称"很多细节由总统决定"（保留执行弹性）</td><td>NVDA / 整体 AI</td><td>直接定义半导体板块方向；执行弹性是利空未发酵成踩踏的缓冲</td></tr>
+          <tr><td><strong>财长 Bessent</strong></td><td>与 USTR 联合声明</td><td>宣布中美关税休战延至 2027-07-10；美方愿售华最高端芯片为 H200</td><td>整体 / 贸易</td><td>风险偏好对冲式支撑，今日指数翻红主因</td></tr>
+          <tr><td>黄仁勋（NVDA）</td><td>国会作证（12 月初）</td><td>称 Nvidia 芯片被非法转运至中国；12/24 节日无新讲话</td><td>NVDA</td><td>直接推动出口管制立法</td></tr>
+          <tr><td>奥特曼（OpenAI）</td><td>公开呼吁（12/23）</td><td>呼吁设立新的联邦 AI 监管机构、警告"情况紧迫"</td><td>AI 监管</td><td>监管预期升温，无涉具体上市公司交易</td></tr>
+        </tbody>
+      </table></div>
+
+      <div class="block">
+        <div class="block-title">关键人物持仓变化 · 国会/政界（STOCK Act）+ 机构</div>
+        <p style="font-size:13.5px;color:var(--subink);">国会交易（STOCK Act）：2026 年全年 45 名议员披露 AI/芯片股 588 笔交易（311 买 / 277 卖），NVDA 领跑（81 笔 / 24 人）、Micron 59 笔、Broadcom 51 笔；但 12 月下旬针对追踪标的的具体新披露暂无命中。机构 13F 为季度披露，本窗口无涉池内公司新动向可核实。实时查询：<a href="https://www.capitoltrades.com/" target="_blank" rel="noopener">Capitol Trades</a> · <a href="https://quiverquant.com/" target="_blank" rel="noopener">Quiver Quantitative</a></p>
+      </div>
+      <p class="src">来源：political.org/The Hill/GSM Global News（特朗普 / Bessent / 黄仁勋 / 奥特曼）· Kapitol.ai（国会持仓）· 12/24</p>
+    </section>
+
+  </main>
+</div>
+
+<!-- ============ 底部定调 ============ -->
+<footer class="finale">
+  <div class="finale-inner" style="--accent:var(--green)">
+    <div class="finale-row">
+      <div class="finale-bar"></div>
+      <div>
+        <div class="finale-label">THE BOTTOM LINE · 一句话定调</div>
+        <div class="finale-title">芯片禁令落地，关税休战托住大盘</div>
+        <div class="finale-lines">
+          <span><b class="hl">后市焦点</b> · 12/25 圣诞休市 · 12/31 年末末日 · 1/4 CES 2027 · 1/8 非农 · 1/26–27 FOMC</span>
+        </div>
+      </div>
+    </div>
+    <div class="finale-src">
+      数据来源：Yahoo Finance v8 真实收盘 ·
+      <a href="https://stockanalysis.com/etf/" target="_blank" rel="noopener">StockAnalysis 板块 ETF</a> ·
+      CNBC/Bloomberg/Reuters
+      <div class="finale-gen">美股日报 · 2026-12-24 · Claude Code 生成</div>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/echarts@5.5.0/dist/echarts.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.149.0/build/three.min.js"></script>
+<script src="market_data.js"></script>
+<script src="dd-series-2026-12-24.js"></script>
+<script>
+// MARKET_DATA 为共享多年序列，按本页日期截断
+(function(){
+  var CUTOFF="2026-12-24";
+  if(typeof MARKET_DATA!=="undefined"){
+    Object.keys(MARKET_DATA).forEach(function(k){
+      MARKET_DATA[k]=MARKET_DATA[k].filter(function(r){return r[0]<=CUTOFF;});
+    });
+  }
+})();
+</script>
+<script>
+(function(){
+  var btns=document.querySelectorAll(".nav-btn");
+  var pages=document.querySelectorAll(".page");
+  var panel=document.getElementById("panel");
+
+  function show(id,scroll){
+    btns.forEach(function(b){b.classList.toggle("active",b.dataset.page===id);});
+    pages.forEach(function(p){p.classList.toggle("active",p.id==="page-"+id);});
+    if(history.replaceState){history.replaceState(null,"","#"+id);}
+    if(scroll){
+      var top=panel.getBoundingClientRect().top+window.pageYOffset-90;
+      if(Math.abs(window.pageYOffset-top)>40){window.scrollTo({top:top,behavior:"smooth"});}
+    }
+    animateBars();
+  }
+  btns.forEach(function(b){b.addEventListener("click",function(){show(b.dataset.page,true);});});
+
+  function animateBars(){
+    document.querySelectorAll(".page.active .bar").forEach(function(bar){
+      bar.style.width="0";
+      requestAnimationFrame(function(){requestAnimationFrame(function(){bar.style.width=bar.dataset.w+"%";});});
+    });
+  }
+
+  var h=location.hash.replace("#","");
+  if(h&&document.getElementById("page-"+h)){show(h,false);}else{animateBars();}
+})();
+</script>
+<script>
+(function(){
+  var GREEN="#2FB344", RED="#E03B42", ICE="#CADCFC", GOLD="#E8B339", MUTED="#8A93B2";
+  var hasLib = typeof echarts!=="undefined" && typeof MARKET_DATA!=="undefined";
+  var fallback=document.getElementById("klineFallback"), klineEl=document.getElementById("kline");
+  if(!hasLib){
+    if(fallback){fallback.hidden=false;} if(klineEl){klineEl.style.display="none";}
+    return;
+  }
+  var chart=null, gauge=null, current="GSPC";
+  var MARKS={
+    GSPC:[{yAxis:7844.52,label:"52 周高 7,844.5"},{yAxis:7405.69,label:"MA50(7,406) 支撑"}],
+    SMH:[{yAxis:671.83,label:"52 周高 671.83"},{yAxis:477.0,label:"MA50(477) 死叉上方阻力"}]
+  };
+  function ma(rows,n){
+    var out=[],s=0;
+    for(var i=0;i<rows.length;i++){
+      s+=rows[i][4]; if(i>=n)s-=rows[i-n][4];
+      out.push(i>=n-1? +(s/n).toFixed(2):"-");
+    }
+    return out;
+  }
+  function option(key){
+    var rows=MARKET_DATA[key];
+    var dates=rows.map(function(r){return r[0];});
+    var k=rows.map(function(r){return [r[1],r[4],r[3],r[2]];});
+    var vol=rows.map(function(r){return {value:r[5],itemStyle:{color:r[4]>=r[1]?"rgba(47,179,68,.45)":"rgba(224,59,66,.45)"}};});
+    var marks=(MARKS[key]||[]).map(function(m){
+      return {yAxis:m.yAxis,lineStyle:{color:GOLD,type:"dashed",width:1.5},
+        label:{formatter:m.label,color:GOLD,fontSize:11,position:"insideEndTop"}};
+    });
+    var zs=Math.max(0,100-90/rows.length*100);
+    return {
+      backgroundColor:"transparent",
+      animation:true,
+      axisPointer:{link:[{xAxisIndex:"all"}]},
+      tooltip:{trigger:"axis",axisPointer:{type:"cross"},
+        backgroundColor:"rgba(16,22,54,.92)",borderColor:"rgba(202,220,252,.3)",
+        textStyle:{color:ICE,fontSize:12},
+        formatter:function(ps){
+          var p=null,i;
+          for(i=0;i<ps.length;i++){if(ps[i].seriesType==="candlestick"){p=ps[i];break;}}
+          if(!p)return "";
+          var d=p.data;
+          var lines=[p.name,"开 "+d[1]+"  收 "+d[2],"低 "+d[3]+"  高 "+d[4]];
+          for(i=0;i<ps.length;i++){if(ps[i].seriesType==="line"&&ps[i].data!=="-")lines.push(ps[i].seriesName+" "+ps[i].data);}
+          return lines.join("<br>");
+        }},
+      legend:{data:["MA50","MA200"],textStyle:{color:MUTED,fontSize:11},top:0,right:8},
+      grid:[{left:64,right:20,top:28,height:330},{left:64,right:20,top:392,height:70}],
+      xAxis:[
+        {type:"category",data:dates,boundaryGap:true,axisLine:{lineStyle:{color:"rgba(202,220,252,.3)"}},axisLabel:{color:MUTED,fontSize:10.5}},
+        {type:"category",gridIndex:1,data:dates,axisLabel:{show:false},axisTick:{show:false},axisLine:{lineStyle:{color:"rgba(202,220,252,.3)"}}}
+      ],
+      yAxis:[
+        {scale:true,splitLine:{lineStyle:{color:"rgba(202,220,252,.12)"}},axisLabel:{color:MUTED,fontSize:10.5}},
+        {gridIndex:1,scale:true,splitNumber:2,axisLabel:{show:false},splitLine:{show:false}}
+      ],
+      dataZoom:[
+        {type:"inside",xAxisIndex:[0,1],start:zs,end:100},
+        {type:"slider",xAxisIndex:[0,1],bottom:6,height:18,start:zs,end:100,
+         borderColor:"rgba(202,220,252,.25)",fillerColor:"rgba(232,179,57,.15)",textStyle:{color:MUTED,fontSize:10}}
+      ],
+      series:[
+        {name:key,type:"candlestick",data:k,
+         itemStyle:{color:GREEN,color0:RED,borderColor:GREEN,borderColor0:RED},
+         markLine:marks.length?{symbol:"none",data:marks}:undefined},
+        {name:"MA50",type:"line",data:ma(rows,50),symbol:"none",lineStyle:{width:1.2,color:ICE},emphasis:{disabled:true}},
+        {name:"MA200",type:"line",data:ma(rows,200),symbol:"none",lineStyle:{width:1.2,color:GOLD},emphasis:{disabled:true}},
+        {name:"成交量",type:"bar",xAxisIndex:1,yAxisIndex:1,data:vol}
+      ]
+    };
+  }
+  function initKline(){
+    if(!klineEl)return;
+    if(!chart){chart=echarts.init(klineEl);}
+    chart.setOption(option(current),true);
+  }
+  document.getElementById("klineTabs").addEventListener("click",function(e){
+    var b=e.target.closest(".ktab"); if(!b)return;
+    current=b.dataset.k;
+    this.querySelectorAll(".ktab").forEach(function(t){t.classList.toggle("active",t===b);});
+    initKline();
+  });
+  function initGauge(){
+    var el=document.getElementById("fgGauge");
+    if(!el||gauge)return;
+    gauge=echarts.init(el);
+    gauge.setOption({series:[{type:"gauge",startAngle:200,endAngle:-20,min:0,max:100,
+      radius:"100%",center:["50%","72%"],
+      axisLine:{lineStyle:{width:10,color:[[0.25,RED],[0.45,"#E8B339"],[0.55,MUTED],[0.75,"#9CC97A"],[1,GREEN]]}},
+      pointer:{length:"58%",width:4,itemStyle:{color:"#1E2761"}},
+      axisTick:{show:false},splitLine:{show:false},
+      axisLabel:{distance:-32,fontSize:9,color:MUTED,formatter:function(v){return {0:"极恐",50:"中性",100:"贪婪"}[v]||"";}},
+      detail:{show:false},
+      data:[{value:59.5}]}]});
+  }
+  function maybeInit(page){
+    if(page==="market")setTimeout(initKline,60);
+    if(page==="tech")setTimeout(initGauge,60);
+  }
+  document.addEventListener("click",function(e){
+    var b=e.target.closest(".nav-btn"); if(b)maybeInit(b.dataset.page);
+  });
+  maybeInit(location.hash.replace("#",""));
+  window.addEventListener("resize",function(){
+    if(chart)chart.resize(); if(gauge)gauge.resize();
+  });
+})();
+</script>
+<script>
+(function(){
+  if(typeof THREE==="undefined")return;
+  var canvas=document.getElementById("heroFx"), hero=document.querySelector(".hero");
+  if(!canvas||!hero)return;
+  var renderer;
+  try{ renderer=new THREE.WebGLRenderer({canvas:canvas,alpha:true,antialias:false}); }
+  catch(e){ return; }
+  var W=hero.clientWidth,H=hero.clientHeight,mobile=W<700;
+  renderer.setSize(W,H,false);
+  renderer.setPixelRatio(Math.min(window.devicePixelRatio,2));
+  var scene=new THREE.Scene();
+  var cam=new THREE.PerspectiveCamera(55,W/H,1,400);
+  cam.position.set(0,20,56); cam.lookAt(0,-6,0);
+  var COLS=mobile?90:160, ROWS=mobile?38:60, SP=1.6;
+  var N=COLS*ROWS, pos=new Float32Array(N*3), col=new Float32Array(N*3);
+  var ice=[0.55,0.72,0.99], gold=[0.91,0.70,0.22];
+  for(var i=0;i<N;i++){
+    var x=i%COLS, z=Math.floor(i/COLS);
+    pos[i*3]=(x-COLS/2)*SP; pos[i*3+1]=0; pos[i*3+2]=(z-ROWS/2)*SP;
+    var r=Math.random(), c=r>0.96?gold:ice, dim=0.3+0.6*Math.random();
+    col[i*3]=c[0]*dim; col[i*3+1]=c[1]*dim; col[i*3+2]=c[2]*dim;
+  }
+  var geo=new THREE.BufferGeometry();
+  geo.setAttribute("position",new THREE.BufferAttribute(pos,3));
+  geo.setAttribute("color",new THREE.BufferAttribute(col,3));
+  var pts=new THREE.Points(geo,new THREE.PointsMaterial({size:mobile?1.4:1.1,vertexColors:true,transparent:true,opacity:0.5,sizeAttenuation:true}));
+  pts.position.y=-12; scene.add(pts);
+  var mx=0,my=0;
+  window.addEventListener("pointermove",function(e){
+    mx=(e.clientX/window.innerWidth-0.5)*2; my=(e.clientY/window.innerHeight-0.5)*2;
+  },{passive:true});
+  var running=true,t=0;
+  new IntersectionObserver(function(es){running=es[0].isIntersecting;},{threshold:0.02}).observe(hero);
+  window.addEventListener("resize",function(){
+    W=hero.clientWidth;H=hero.clientHeight;
+    renderer.setSize(W,H,false);cam.aspect=W/H;cam.updateProjectionMatrix();
+  });
+  (function loop(){
+    requestAnimationFrame(loop);
+    if(!running)return;
+    t+=0.008;
+    var p=geo.attributes.position.array;
+    for(var i=0;i<N;i++){
+      var x=p[i*3],z=p[i*3+2];
+      p[i*3+1]=Math.sin(x*0.18+t)*1.6
+              +Math.cos(z*0.22+t*1.4)*1.4
+              +Math.sin((x+z)*0.08+t*0.7)*2.2
+              +Math.sin(x*0.045-t*0.5)*Math.cos(z*0.05+t*0.3)*2.8;
+    }
+    geo.attributes.position.needsUpdate=true;
+    pts.rotation.y+=(mx*0.05-pts.rotation.y)*0.04;
+    cam.position.y+=((20+my*3)-cam.position.y)*0.04;
+    cam.lookAt(0,-6,0);
+    renderer.render(scene,cam);
+  })();
+})();
+</script>
+<script>
+(function(){
+  /* 行情跑马灯 */
+  var track=document.getElementById("tapeTrack"), tape=document.getElementById("tape");
+  if(track && typeof MARKET_DATA!=="undefined"){
+    var NAMES={GSPC:"标普 500",IXIC:"纳斯达克",DJI:"道琼斯",SMH:"半导体 SMH"};
+    var html='<span class="tape-item"><span class="tk" style="color:#E8B339">2026-12-24 美东收盘</span></span>';
+    ["GSPC","IXIC","DJI","SMH"].forEach(function(k){
+      var rows=MARKET_DATA[k], a=rows[rows.length-1], b=rows[rows.length-2];
+      var pc=(a[4]-b[4])/b[4]*100, up=pc>=0, col=up?"#2FB344":"#E03B42";
+      html+='<span class="tape-item"><span class="tk">'+NAMES[k]+'</span><span class="num">'
+           +a[4].toLocaleString("en-US")+'</span><span class="pc" style="color:'+col+'">'
+           +(up?"+":"")+pc.toFixed(2)+'%</span></span>';
+    });
+    html+='<span class="tape-item"><span class="tk">VIX</span><span class="num">14.82</span><span class="pc" style="color:#E03B42">−5.48%</span></span>';
+    html+='<span class="tape-item"><span class="tk">恐惧贪婪指数</span><span class="pc" style="color:#CADCFC">54.3 · 中性区间</span></span>';
+    track.innerHTML=html+html;
+    tape.hidden=false;
+  }
+  /* 统计卡数字滚动 */
+  var seen=new WeakSet();
+  function countUp(el){
+    var txt=el.textContent, m=txt.match(/-?\d[\d,]*\.?\d*/);
+    if(!m)return;
+    var raw=m[0], target=parseFloat(raw.replace(/,/g,"")), dec=(raw.split(".")[1]||"").length;
+    var comma=raw.indexOf(",")>=0, t0=null;
+    function fmt(v){return comma? v.toLocaleString("en-US",{minimumFractionDigits:dec,maximumFractionDigits:dec}) : v.toFixed(dec);}
+    (function step(ts){
+      if(t0===null){t0=ts||performance.now();}
+      var now=ts||performance.now();
+      var k=Math.min(1,(now-t0)/700), e=1-Math.pow(1-k,3);
+      el.textContent=txt.replace(raw,fmt(target*e));
+      if(k<1)requestAnimationFrame(step); else el.textContent=txt;
+    })();
+  }
+  var io=new IntersectionObserver(function(es){
+    es.forEach(function(en){
+      if(en.isIntersecting&&!seen.has(en.target)){seen.add(en.target);countUp(en.target);}
+    });
+  },{threshold:0.4});
+  document.querySelectorAll(".stat .v").forEach(function(el){io.observe(el);});
+  /* 大盘总览表格行点击联动 K 线 */
+  var MAP={"^GSPC":"GSPC","^IXIC":"IXIC","^DJI":"DJI","SMH":"SMH"};
+  var card=document.getElementById("klineCard");
+  if(card && typeof MARKET_DATA!=="undefined"){
+    document.querySelectorAll("#page-market tbody tr").forEach(function(tr){
+      var code=tr.cells[1]?tr.cells[1].textContent.trim():"";
+      var key=MAP[code]; if(!key)return;
+      tr.classList.add("rowlink"); tr.title="点击查看 "+code+" 日线 K 线";
+      tr.addEventListener("click",function(){
+        var tab=document.querySelector('.ktab[data-k="'+key+'"]');
+        if(tab)tab.click();
+        card.scrollIntoView({behavior:"smooth",block:"center"});
+        card.classList.remove("flash"); void card.offsetWidth; card.classList.add("flash");
+      });
+    });
+  }
+})();
+</script>
+<script>
+(function(){
+  /* 活倒计时 */
+  var tbl=document.querySelector("#page-radar table tbody");
+  if(tbl){
+    var fmt=new Intl.DateTimeFormat("en-CA",{timeZone:"America/New_York"});
+    var today=new Date(fmt.format(new Date())+"T00:00:00");
+    Array.prototype.forEach.call(tbl.rows,function(tr){
+      var m=(tr.cells[0]?tr.cells[0].textContent:"").match(/(\d{1,2})\/(\d{1,2})/);
+      if(!m||!tr.cells[1])return;
+      var d=Math.round((new Date(2026,+m[1]-1,+m[2])-today)/864e5), b;
+      if(d<0)b='<span class="cd-badge cd-past">已过</span>';
+      else if(d===0)b='<span class="cd-badge cd-today"><span class="cd-dot"></span>今日</span>';
+      else if(d<=2)b='<span class="cd-badge cd-soon"><span class="cd-dot"></span>'+(d===1?"明日":"还有 2 天")+'</span>';
+      else b='<span class="cd-badge cd-future">还有 '+d+' 天</span>';
+      tr.cells[1].innerHTML=b;
+    });
+  }
+  /* 巨型编号水印 */
+  document.querySelectorAll(".page-head").forEach(function(h){
+    var n=h.querySelector(".sec-no");
+    if(n)h.setAttribute("data-no",n.textContent.trim().split(" /")[0]);
+  });
+  if(typeof echarts==="undefined"||typeof MARKET_DATA==="undefined")return;
+  var GREEN="#2FB344",RED="#E03B42",ICE="#CADCFC",GOLD="#E8B339",MUTED="#8A93B2";
+  var charts=[];
+  function mk(el,opt){var c=echarts.init(el);c.setOption(opt);charts.push(c);return c;}
+
+  /* ① Sparkline 迷你卡 */
+  var sparkBuilt=false;
+  function buildSparks(){
+    if(sparkBuilt)return; sparkBuilt=true;
+    var g=document.getElementById("sparkGrid"); if(!g)return;
+    g.hidden=false;
+    var NAMES={GSPC:"标普 500",IXIC:"纳斯达克",DJI:"道琼斯",SMH:"半导体 SMH"};
+    ["GSPC","IXIC","DJI","SMH"].forEach(function(k){
+      var rows=MARKET_DATA[k].slice(-30), a=rows[rows.length-1], b=rows[rows.length-2];
+      var pc=(a[4]-b[4])/b[4]*100, up=pc>=0;
+      var card=document.createElement("div"); card.className="spark-card";
+      card.title="点击查看 "+NAMES[k]+" 日线 K 线";
+      card.innerHTML='<div class="sk-name">'+NAMES[k]+'</div>'
+        +'<div class="sk-close">'+a[4].toLocaleString("en-US")
+        +'<span class="sk-badge" style="background:'+(up?"rgba(47,179,68,.18)":"rgba(224,59,66,.18)")+';color:'+(up?GREEN:RED)+'">'+(up?"+":"")+pc.toFixed(2)+'%</span></div>'
+        +'<div class="sk-chart"></div><div class="sk-cap">近 30 个交易日 · 悬停查价</div>';
+      g.appendChild(card);
+      var col=up?GREEN:RED;
+      mk(card.querySelector(".sk-chart"),{
+        grid:{left:0,right:0,top:4,bottom:0},
+        xAxis:{type:"category",show:false,data:rows.map(function(r){return r[0];})},
+        yAxis:{type:"value",show:false,scale:true},
+        tooltip:{trigger:"axis",confine:true,backgroundColor:"rgba(16,22,54,.92)",borderColor:"rgba(202,220,252,.3)",textStyle:{color:ICE,fontSize:11},
+          formatter:function(p){return p[0].name+"<br>收盘 "+p[0].value.toLocaleString("en-US");}},
+        series:[{type:"line",data:rows.map(function(r){return r[4];}),symbol:"none",smooth:true,
+          lineStyle:{width:1.6,color:col},
+          areaStyle:{color:{type:"linear",x:0,y:0,x2:0,y2:1,colorStops:[{offset:0,color:col+"55"},{offset:1,color:col+"00"}]}}}]
+      });
+      card.addEventListener("click",function(){
+        var tab=document.querySelector('.ktab[data-k="'+k+'"]'); if(tab)tab.click();
+        var kc=document.getElementById("klineCard");
+        if(kc){kc.scrollIntoView({behavior:"smooth",block:"center"});kc.classList.remove("flash");void kc.offsetWidth;kc.classList.add("flash");}
+      });
+    });
+  }
+
+  /* ② 技术面驾驶舱：四联仪表盘 */
+  var cockBuilt=false;
+  function gaugeOpt(val,min,max,zones,suffix){
+    return {series:[{type:"gauge",startAngle:205,endAngle:-25,min:min,max:max,radius:"95%",center:["50%","62%"],
+      axisLine:{lineStyle:{width:9,color:zones}},
+      pointer:{length:"60%",width:4,itemStyle:{color:ICE}},
+      axisTick:{show:false},splitLine:{show:false},axisLabel:{show:false},
+      detail:{valueAnimation:true,fontSize:17,fontWeight:700,fontFamily:"SF Mono,Menlo,monospace",color:"#fff",offsetCenter:[0,"34%"],formatter:"{value}"+suffix},
+      data:[{value:val}]}]};
+  }
+  function buildCockpit(){
+    if(cockBuilt)return; cockBuilt=true;
+    var card=document.getElementById("cockpitCard"); if(!card)return;
+    card.hidden=false;
+    mk(document.getElementById("gVIX"),gaugeOpt(14.82,0,40,[[0.375,GREEN],[0.5,GOLD],[0.75,RED],[1,"#8C2328"]],""));
+    mk(document.getElementById("gFG"), gaugeOpt(54.3,0,100,[[0.25,RED],[0.45,GOLD],[0.55,MUTED],[0.75,"#9CC97A"],[1,GREEN]],""));
+    mk(document.getElementById("gRSI"),gaugeOpt(57.1,0,100,[[0.3,GREEN],[0.7,MUTED],[1,RED]],""));
+    mk(document.getElementById("gBR"), gaugeOpt(0.04,-1.5,1.5,[[0.333,RED],[0.667,GOLD],[1,GREEN]],"pp"));
+  }
+
+  /* ④ 技术分析 · 三线小图（收盘价 / MA50 / MA200，近 50 交易日） */
+  var MA200_COL="#7E8FE6", techBuilt=false;
+  function maSeries(close,n){
+    var out=[],sum=0;
+    for(var i=0;i<close.length;i++){
+      sum+=close[i];
+      if(i>=n)sum-=close[i-n];
+      out.push(i>=n-1?sum/n:null);
+    }
+    return out;
+  }
+  function buildTech(){
+    if(techBuilt)return; techBuilt=true;
+    if(typeof MARKET_DATA==="undefined")return;
+    [["IXIC","tv-IXIC"],["SMH","tv-SMH"],["GSPC","tv-GSPC"],["DJI","tv-DJI"]].forEach(function(d){
+      var k=d[0],el=document.getElementById(d[1]); if(!el||!MARKET_DATA[k])return;
+      var rows=MARKET_DATA[k], close=rows.map(function(r){return r[4];});
+      var ma50=maSeries(close,50), ma200=maSeries(close,200);
+      var N=Math.min(50,rows.length), s=rows.length-N;
+      var dates=rows.slice(s).map(function(r){return r[0];});
+      mk(el,{
+        grid:{left:48,right:10,top:10,bottom:18},
+        tooltip:{trigger:"axis",backgroundColor:"rgba(16,22,54,.92)",borderColor:"rgba(202,220,252,.3)",textStyle:{color:ICE,fontSize:11},
+          formatter:function(p){var t=p[0].name;p.forEach(function(x){if(x.value!=null)t+="<br>"+x.marker+x.seriesName+" "+(+x.value).toLocaleString("en-US",{maximumFractionDigits:2});});return t;}},
+        xAxis:{type:"category",data:dates,boundaryGap:false,
+          axisLabel:{color:MUTED,fontSize:9,interval:Math.floor(N/4),formatter:function(v){return v.slice(5);}},
+          axisLine:{lineStyle:{color:"rgba(202,220,252,.2)"}},axisTick:{show:false}},
+        yAxis:{type:"value",scale:true,
+          axisLabel:{color:MUTED,fontSize:9,formatter:function(v){return v>=1000?(v/1000).toFixed(1)+"k":v.toFixed(0);}},
+          splitLine:{lineStyle:{color:"rgba(202,220,252,.1)"}}},
+        series:[
+          {name:"收盘",type:"line",data:close.slice(s),symbol:"none",lineStyle:{width:2,color:ICE},z:3},
+          {name:"MA50",type:"line",data:ma50.slice(s),symbol:"none",smooth:true,lineStyle:{width:1.4,color:GOLD},z:2},
+          {name:"MA200",type:"line",data:ma200.slice(s),symbol:"none",smooth:true,lineStyle:{width:1.4,color:MA200_COL},z:1}
+        ]
+      });
+    });
+  }
+
+  /* ⑤ 个股深读卡：价格 + MA20/MA50/MA200 + 支撑阻力横线，近 50 个交易日 */
+  var ddBuilt=false;
+  function buildDD(){
+    if(ddBuilt)return; ddBuilt=true;
+    if(typeof DD_SERIES==="undefined")return;
+    [["IREN","dd-IREN",11.07,17.17],["SMR","dd-SMR",2.56,4.03]].forEach(function(d){
+      var sym=d[0],id=d[1],sup=d[2],res=d[3];
+      var el=document.getElementById(id); if(!el||!DD_SERIES[sym])return;
+      var ser=DD_SERIES[sym], close=ser.closes, dates=ser.dates;
+      var ma20=maSeries(close,20), ma50=maSeries(close,50), ma200=maSeries(close,200);
+      var N=Math.min(50,close.length), s=close.length-N;
+      mk(el,{
+        grid:{left:50,right:14,top:10,bottom:18},
+        tooltip:{trigger:"axis",backgroundColor:"rgba(16,22,54,.92)",borderColor:"rgba(202,220,252,.3)",textStyle:{color:ICE,fontSize:11},
+          formatter:function(p){var t=p[0].name;p.forEach(function(x){if(x.value!=null)t+="<br>"+x.marker+x.seriesName+" $"+(+x.value).toLocaleString("en-US",{maximumFractionDigits:2});});return t;}},
+        xAxis:{type:"category",data:dates.slice(s),boundaryGap:false,
+          axisLabel:{color:MUTED,fontSize:9,interval:Math.floor(N/4),formatter:function(v){return v.slice(5);}},
+          axisLine:{lineStyle:{color:"rgba(202,220,252,.2)"}},axisTick:{show:false}},
+        yAxis:{type:"value",scale:true,
+          axisLabel:{color:MUTED,fontSize:9,formatter:function(v){return "$"+v.toFixed(0);}},
+          splitLine:{lineStyle:{color:"rgba(202,220,252,.1)"}}},
+        series:[
+          {name:"收盘",type:"line",data:close.slice(s),symbol:"none",lineStyle:{width:2,color:ICE},itemStyle:{color:ICE},z:3,
+            markLine:{symbol:"none",lineStyle:{type:"dashed",width:1},
+              label:{position:"insideStartTop",fontSize:10,fontFamily:"SF Mono,Menlo,monospace"},
+              data:[
+                {yAxis:sup,lineStyle:{color:GREEN},label:{color:GREEN,formatter:"支撑 $"+sup}},
+                {yAxis:res,lineStyle:{color:RED},label:{color:RED,formatter:"阻力 $"+res}}
+              ]}},
+          {name:"MA20",type:"line",data:ma20.slice(s),symbol:"none",smooth:true,lineStyle:{width:1.2,color:"#9CC97A"},itemStyle:{color:"#9CC97A"},z:2},
+          {name:"MA50",type:"line",data:ma50.slice(s),symbol:"none",smooth:true,lineStyle:{width:1.4,color:GOLD},itemStyle:{color:GOLD},z:2},
+          {name:"MA200",type:"line",data:ma200.slice(s),symbol:"none",smooth:true,lineStyle:{width:1.4,color:MA200_COL},itemStyle:{color:MA200_COL},z:1}
+        ]
+      });
+    });
+  }
+
+  /* ③ 初请失业金：实际 vs 预期 vs 前值（好于预期） */
+  var cpiBuilt=false;
+  function go(page){
+    if(page==="market")setTimeout(buildSparks,80);
+    if(page==="tech"){setTimeout(buildCockpit,80);setTimeout(buildTech,90);}
+    if(page==="stocks")setTimeout(buildDD,80);
+  }
+  document.addEventListener("click",function(e){var b=e.target.closest(".nav-btn");if(b)go(b.dataset.page);});
+  go(location.hash.replace("#","")||"radar");
+  window.addEventListener("resize",function(){charts.forEach(function(c){c.resize();});});
+})();
+</script>
+<script src="dates.js"></script>
+<script>
+(function(){
+  if(typeof REPORT_DATES==="undefined"||!REPORT_DATES.length)return;
+  var btn=document.getElementById("calBtn"),panel=document.getElementById("calPanel"),
+      grid=document.getElementById("calGrid"),title=document.getElementById("calTitle"),
+      foot=document.getElementById("calFoot"),cur=document.getElementById("calCur");
+  var m=document.title.match(/\d{4}-\d{2}-\d{2}/);
+  var PAGE_DATE=m?m[0]:REPORT_DATES[REPORT_DATES.length-1];
+  var LATEST=REPORT_DATES[REPORT_DATES.length-1];
+  var has=new Set(REPORT_DATES);
+  var d0=new Date(PAGE_DATE+"T00:00:00"), view={y:d0.getFullYear(),m:d0.getMonth()};
+  cur.textContent=PAGE_DATE;
+  foot.innerHTML='金色日期有日报，点击查看 · 最新一期：<b style="color:var(--gold)">'+LATEST+"</b>";
+  function render(){
+    title.textContent=view.y+" 年 "+(view.m+1)+" 月";
+    grid.innerHTML="";
+    var start=new Date(view.y,view.m,1).getDay(), days=new Date(view.y,view.m+1,0).getDate();
+    for(var i=0;i<start;i++){var e=document.createElement("span");e.className="cal-day";grid.appendChild(e);}
+    for(var d=1;d<=days;d++){
+      var iso=view.y+"-"+String(view.m+1).padStart(2,"0")+"-"+String(d).padStart(2,"0");
+      var e=document.createElement("span");
+      e.className="cal-day"+(has.has(iso)?" has":"")+(iso===PAGE_DATE?" cur":"");
+      e.textContent=d;
+      if(has.has(iso)){
+        (function(iso){e.addEventListener("click",function(){location.href=pageURL(iso);});})(iso);
+        e.title="查看 "+iso+" 日报";
+      }
+      grid.appendChild(e);
+    }
+  }
+  document.getElementById("calPrev").addEventListener("click",function(){view.m--;if(view.m<0){view.m=11;view.y--;}render();});
+  document.getElementById("calNext").addEventListener("click",function(){view.m++;if(view.m>11){view.m=0;view.y++;}render();});
+  btn.addEventListener("click",function(e){e.stopPropagation();panel.hidden=!panel.hidden;});
+  document.addEventListener("click",function(e){if(!panel.hidden&&!panel.contains(e.target))panel.hidden=true;});
+  render(); btn.hidden=false;
+})();
+</script>
+</body>
+</html>
